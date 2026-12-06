@@ -40,6 +40,20 @@ MCP server (stdio): `dotnet run --project src/CensusChecker.Mcp`. Example client
 { "mcpServers": { "census-checker": { "command": "dotnet", "args": ["run", "--project", "src/CensusChecker.Mcp"] } } }
 ```
 
+## Run with Docker
+
+Needs [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Windows, Mac or Linux).
+
+```bash
+docker compose up --build
+```
+
+Open http://localhost:8080 and choose **Generate a synthetic file with errors**. The browser talks to the site on port 8080; nginx proxies `/api` and `/health` to the API container (also published at http://localhost:5080). `web/public/config.json` already uses an empty `apiBaseUrl`, so requests stay same-origin.
+
+The first build downloads the .NET and Node images and can take several minutes. Later starts are much faster. Stop with Ctrl+C, or `docker compose down`.
+
+This does not replace the local .NET and Node flow above, which is still what the tests and CI use.
+
 ## Tests
 
 ```bash
