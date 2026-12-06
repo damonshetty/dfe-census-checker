@@ -1,0 +1,228 @@
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+    @if (fileError()) {
+      <div class="govuk-error-summary" #formErrorSummary tabindex="-1" aria-labelledby="form-error-title">
+        <div role="alert">
+          <h2 class="govuk-error-summary__title" id="form-error-title">There is a problem</h2>
+          <div class="govuk-error-summary__body">
+            <ul class="govuk-list govuk-error-summary__list">
+              <li><a href="#census-file" (click)="focusTarget($event, 'census-file')">{{ fileError() }}</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    }
+
+    @if (errors().length) {
+      <div class="govuk-error-summary" #errorSummary tabindex="-1" aria-labelledby="error-summary-title" data-testid="error-summary">
+        <div role="alert">
+          <h2 class="govuk-error-summary__title" id="error-summary-title">
+            Your file has {{ errors().length }} {{ errors().length === 1 ? 'error' : 'errors' }} to fix before it is ready to submit
+          </h2>
+          <div class="govuk-error-summary__body">
+            <ul class="govuk-list govuk-error-summary__list">
+              @for (issue of errors(); track issue.id) {
+                <li>
+                  <a [href]="'#' + anchorFor(issue)" (click)="focusTarget($event, anchorFor(issue))">{{ issueLabel(issue) }}: {{ issue.message }}</a>
+                </li>
+              }
+            </ul>
+          </div>
+        </div>
+      </div>
+    }
+
+    <h1 class="govuk-heading-xl">Check a school census file</h1>
+
+    <div class="govuk-inset-text" data-testid="rules-banner">
+      Rules: <strong>{{ rulesText() }}</strong>.
+      From the published
+      <a class="govuk-link" href="https://www.gov.uk/guidance/complete-the-school-census/check-your-data" rel="noopener noreferrer">school census validation rules</a>
+      (15 rules covered in this demo).
+    </div>
+
+    <p class="govuk-body">
+      Upload a CSV file of synthetic pupil records. The file is checked in memory against the published 2026 to 2027 validation rules and then discarded.
+      Errors must be fixed. Queries can be accepted with an explanation note.
+    </p>
+    <div class="govuk-warning-text">
+      <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+      <strong class="govuk-warning-text__text">
+        <span class="govuk-visually-hidden">Warning</span>
+        Do not upload real pupil data. Use the synthetic file below.
+      </strong>
+    </div>
+
+    <form (submit)="$event.preventDefault(); check()" novalidate>
+      <div class="govuk-form-group" [class.govuk-form-group--error]="fileError()">
+        <label class="govuk-label govuk-label--m" for="census-file">Upload a census CSV file</label>
+        <div id="census-file-hint" class="govuk-hint">
+          Columns: Term, ReferenceDate, SchoolName, Phase, UPN, FormerUPN, Surname, Forename, Sex, DOB, EntryDate. Maximum 1MB.
+        </div>
+        @if (fileError()) {
+          <p id="census-file-error" class="govuk-error-message"><span class="govuk-visually-hidden">Error:</span> {{ fileError() }}</p>
+        }
+        <input
+          #fileInput
+          class="govuk-file-upload"
+          [class.govuk-file-upload--error]="fileError()"
+          id="census-file"
+          name="censusFile"
+          type="file"
+          accept=".csv,text/csv"
+          [attr.aria-describedby]="fileError() ? 'census-file-hint census-file-error' : 'census-file-hint'"
+          (change)="onFileChange($event)"
+        />
+      </div>
+      <div class="govuk-button-group">
+        <button type="submit" class="govuk-button" [disabled]="phase() === 'checking'" [attr.aria-disabled]="phase() === 'checking'">Check file</button>
+        <button type="button" class="govuk-button govuk-button--secondary" (click)="generate(true)">Generate a synthetic file with errors</button>
+        <button type="button" class="govuk-button govuk-button--secondary" (click)="generate(false)">Generate a clean synthetic file</button>
+      </div>
+      @if (synthetic(); as s) {
+        <p class="govuk-body">
+          Using <strong>{{ s.name }}</strong> (synthetic, fake UPNs).
+          <a class="govuk-link" [href]="s.url" [attr.download]="s.name">Download {{ s.name }}</a>
+        </p>
+      }
+    </form>
+
+    <p class="govuk-body" role="status" aria-live="polite" id="check-status" data-testid="status">{{ status() }}</p>
+  </div>
+</div>
+
+@if (result(); as r) {
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-full">
+      @if (ready()) {
+        <div class="govuk-panel govuk-panel--confirmation" data-testid="ready-panel">
+          <h2 class="govuk-panel__title">Ready to submit</h2>
+          <div class="govuk-panel__body">
+            No errors{{ queries().length ? ' and every query has an explanation note' : '' }}
+          </div>
+        </div>
+      } @else {
+        <div class="govuk-notification-banner" role="region" aria-labelledby="not-ready-title" data-testid="not-ready">
+          <div class="govuk-notification-banner__header">
+            <h2 class="govuk-notification-banner__title" id="not-ready-title">Not ready to submit</h2>
+          </div>
+          <div class="govuk-notification-banner__content">
+            <p class="govuk-notification-banner__heading">
+              @if (errors().length) {
+                Fix {{ errors().length }} {{ errors().length === 1 ? 'error' : 'errors' }}.
+              }
+              @if (unexplained()) {
+                Add an explanation note to {{ unexplained() }} {{ unexplained() === 1 ? 'query' : 'queries' }}.
+              }
+            </p>
+          </div>
+        </div>
+      }
+
+      <p class="govuk-body">Checked {{ r.rowCount }} pupil rows against rules {{ r.rulesVersion }} {{ r.sourceVersion }}.</p>
+
+      <h2 class="govuk-heading-l" id="must-fix">Must fix ({{ errors().length }})</h2>
+      @if (errors().length) {
+        <p class="govuk-body">Errors block the return. Correct the value in your management information system and check the file again.</p>
+        @for (issue of errors(); track issue.id) {
+          <ng-container [ngTemplateOutlet]="issueCard" [ngTemplateOutletContext]="{ $implicit: issue }" />
+        }
+      } @else {
+        <p class="govuk-body">No errors.</p>
+      }
+
+      <h2 class="govuk-heading-l" id="check-and-explain">Check and explain ({{ queries().length }})</h2>
+      @if (queries().length) {
+        <p class="govuk-body">Queries do not block the return if the data is correct. Check each one and add a note explaining it.</p>
+        @for (issue of queries(); track issue.id) {
+          <ng-container [ngTemplateOutlet]="issueCard" [ngTemplateOutletContext]="{ $implicit: issue }" />
+        }
+      } @else {
+        <p class="govuk-body">No queries.</p>
+      }
+
+      @if (errors().length || queries().length) {
+        <button type="button" class="govuk-button govuk-button--secondary" (click)="downloadFixList()">Download fix list (CSV)</button>
+        <p class="govuk-body-s">The fix list holds row numbers, field names, rule numbers, messages and your notes. It holds no pupil details.</p>
+      }
+    </div>
+  </div>
+}
+
+<ng-template #issueCard let-issue>
+  <div class="govuk-summary-card app-issue" [id]="anchorFor(issue)" tabindex="-1" [attr.data-testid]="'issue-' + issue.id">
+    <div class="govuk-summary-card__title-wrapper">
+      <h3 class="govuk-summary-card__title">
+        {{ issueLabel(issue) }}
+        <strong class="govuk-tag" [class.govuk-tag--red]="issue.severity === 'error'" [class.govuk-tag--yellow]="issue.severity === 'query'">
+          {{ issue.severity === 'error' ? 'Error' : 'Query' }} {{ issue.ruleId }}
+        </strong>
+        @if (issue.severity === 'query' && noteFor(issue).trim()) {
+          <strong class="govuk-tag govuk-tag--green">Explained</strong>
+        }
+      </h3>
+    </div>
+    <div class="govuk-summary-card__content">
+      <p class="govuk-body">{{ issue.message }}</p>
+      @if (issue.official && issue.sourceUrl) {
+        <p class="govuk-body-s">
+          Rule {{ issue.ruleId }} in the
+          <a class="govuk-link" [href]="issue.sourceUrl" rel="noopener noreferrer">published validation rules (xlsx)</a>
+        </p>
+      }
+
+      <button type="button" class="govuk-button govuk-button--secondary app-explain" [attr.aria-expanded]="!!openExplain()[issue.id]" [attr.aria-controls]="'explain-' + issue.id" (click)="toggleExplain(issue)">
+        {{ openExplain()[issue.id] ? 'Hide explanation' : 'Explain this' }}<span class="govuk-visually-hidden"> for {{ issueLabel(issue) }}</span>
+      </button>
+      <div [id]="'explain-' + issue.id" aria-live="polite">
+        @if (openExplain()[issue.id]) {
+          @let ex = explanationFor(issue);
+          @if (ex === 'loading') {
+            <p class="govuk-body">Finding the official wording…</p>
+          } @else if (isExplanation(ex)) {
+            @if (ex.outcome === 'answered') {
+              <div class="govuk-inset-text app-explanation">
+                @if (ex.rule) {
+                  <h4 class="govuk-heading-s">The rule says</h4>
+                  <blockquote class="govuk-body app-quote">“{{ ex.rule.quote }}”</blockquote>
+                  <p class="govuk-body-s"><a class="govuk-link" [href]="ex.rule.sourcePath" rel="noopener noreferrer">{{ ex.rule.title }}</a></p>
+                }
+                @if (ex.guidance) {
+                  <h4 class="govuk-heading-s">The guidance says</h4>
+                  <blockquote class="govuk-body app-quote">“{{ ex.guidance.quote }}”</blockquote>
+                  <p class="govuk-body-s"><a class="govuk-link" [href]="ex.guidance.sourcePath" rel="noopener noreferrer">{{ ex.guidance.title }}</a></p>
+                }
+                @if (ex.nextStep) {
+                  <h4 class="govuk-heading-s">What to do next</h4>
+                  <blockquote class="govuk-body app-quote">“{{ ex.nextStep.quote }}”</blockquote>
+                  <p class="govuk-body-s"><a class="govuk-link" [href]="ex.nextStep.sourcePath" rel="noopener noreferrer">{{ ex.nextStep.title }}</a></p>
+                }
+                <p class="govuk-body-s">Quoted word for word from published guidance. Not advice from DfE.</p>
+              </div>
+            } @else {
+              <p class="govuk-body">{{ ex.text }}</p>
+            }
+          } @else if (ex) {
+            <p class="govuk-body">{{ ex.message }}</p>
+          }
+        }
+      </div>
+
+      @if (issue.severity === 'query') {
+        <div class="govuk-form-group">
+          <label class="govuk-label" [for]="'note-' + issue.id">Explanation note for {{ issueLabel(issue) }}</label>
+          <div class="govuk-hint" [id]="'note-hint-' + issue.id">Say why the data is correct, as you would in COLLECT. Do not include pupil names.</div>
+          <textarea
+            class="govuk-textarea"
+            rows="2"
+            maxlength="500"
+            [id]="'note-' + issue.id"
+            [attr.aria-describedby]="'note-hint-' + issue.id"
+            [value]="noteFor(issue)"
+            (input)="setNote(issue, $any($event.target).value)"
+          ></textarea>
+        </div>
+      }
+    </div>
+  </div>
+</ng-template>

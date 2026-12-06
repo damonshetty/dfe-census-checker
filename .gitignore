@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+.vs/
+# Node / Angular
+node_modules/
+web/dist/
+web/.angular/
+web/playwright-report/
+web/test-results/
+# Eval output (rebuilt on each run)
+eval/results/
+# Secrets and local settings: never commit
+.env
+.env.*
+appsettings.*.local.json
+*.publishsettings
+*.pfx
+*.pem

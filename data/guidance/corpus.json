@@ -1,0 +1,1303 @@
+{
+ "snapshotDate": "2026-12-06",
+ "licence": "Open Government Licence v3.0",
+ "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+ "publisher": "Department for Education",
+ "documents": [
+  {
+   "id": "g000",
+   "page": "Complete the school census: Check your data",
+   "section": "Check your data",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+   "text": "Information on validating your data, resolving errors and checking any funding reports that use your school census return. When you submit your school census data on COLLECT, the system runs a number of validation checks against the data. It will highlight any errors or queries in red against the relevant data item. You’ll get an error when data rules are broken - for example, when: the return contains an ‘illegal character’; a value may be out of range; data is missing; You must correct all errors. You’ll get a query where the data is unusual or unexpected, which could mean an inaccuracy or omission in the data - for example, where: no pupils are reported as having special educational needs; there is a probability of data being omitted, such as suspensions or permanent exclusions; You must investigate all queries and either: amend the data;"
+  },
+  {
+   "id": "g001",
+   "page": "Complete the school census: Check your data",
+   "section": "Check your data",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+   "text": "provide suitable notepad explanations in COLLECT; Your software may contain data checks, which will help you to identify and correct errors and inconsistencies in your data before it generates your school census return. Along with the school summary, errors and queries, there are a number of reports in COLLECT that you should use to check your data."
+  },
+  {
+   "id": "g002",
+   "page": "Complete the school census: Check your data",
+   "section": "Viewing your errors and queries",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#viewing-your-errors-and-queries",
+   "text": "You can view the errors and queries from within (or once you’ve opened) the school census return in COLLECT. Click on ‘all errors’ at the top of the screen to see a list of all errors and queries relating to your return. Click on the details button to see which data items the validation is checking. If you click on one of the underlined fields, you’ll see the corresponding data item in the return. There are 2 levels of errors, ‘return level’ and ‘data item level’. Return level errors relate to your whole return, rather than an individual data item."
+  },
+  {
+   "id": "g003",
+   "page": "Complete the school census: Check your data",
+   "section": "Correcting errors",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#correcting-errors",
+   "text": "You can identify which data contains the incorrect value by clicking on the field value in the details section in COLLECT. To resolve errors, we recommend that schools correct the data in their management information system (MIS), then reload their data collection file to COLLECT, overwriting the incorrect one."
+  },
+  {
+   "id": "g004",
+   "page": "Complete the school census: Check your data",
+   "section": "Adding explanation notes for queries",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#adding-explanation-notes-for-queries",
+   "text": "You need to provide explanatory information for individual queries as a note on COLLECT. All queries need an explanation, but you can enter one note to cover numerous queries. You can add notes in the ‘return level notes’ section. COLLECT guides for schools and local authorities are available for assistance. To add a return level note, double-click on the pen or notepad (where there is already a note present) icon in the return level notes section. Click add new note. Type the error or query number along with your explanation in the box provided, ensuring you provide an explanation for all of your unresolvable errors and queries. Click create to save your notes. Once saved, you’re unable to edit the note - however, you can add further notes to supplement throughout the collection. A list of COLLECT queries and explanatory notes to help you complete the school census are available in School census: notepad entries 2026 to 2027 (Excel file, 64KB)."
+  },
+  {
+   "id": "g005",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#collect-reports",
+   "text": "The school census data will be used to finalise funding allocations. It’s important that you check the accuracy of your school’s returns before you submit them. There are a number of reports in COLLECT that you should use to check your data. You can access your reports using the ‘launch reports’ button on the school ‘source page’ of COLLECT. Some reports only get updated overnight. Find out how to run these reports in the COLLECT guides for schools and local authorities."
+  },
+  {
+   "id": "g006",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports used for funding – Pupil number report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#pupil-number-report",
+   "text": "This provides a headcount of your pupils by national curriculum year group, the headcount of your pupils minus subsidiary registrations and the number of pupils that will be used in numerous funding streams and therefore will account for funded and extended hours and unresolved duplicate UPNs."
+  },
+  {
+   "id": "g007",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports used for funding – Duplicate unique pupil number (UPN) and duplicate pupil report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#duplicate-unique-pupil-number-upn-and-duplicate-pupil-report",
+   "text": "The duplicate UPN report shows any pupils appearing on your census and that of another school where there is an invalid combination of enrolment statuses. Your funding may be affected if these remain unresolved at database closure. The duplicate pupil report identifies pupils whose personal details are the same but the UPN differs."
+  },
+  {
+   "id": "g008",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports used for funding – Free school meals (FSM) report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#free-school-meals-fsm-report",
+   "text": "Allows schools to check the FSM eligibility data submitted in their census return. This report only refers to FSM eligibility reported in the current census and not the FSM ever measure used to allocate the pupil premium."
+  },
+  {
+   "id": "g009",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports used for funding – Universal infant free school meals",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#universal-infant-free-school-meals",
+   "text": "Provides a breakdown of the infant pupils that we will use in the universal infant FSM funding calculation. Highlights the number of early years pupils who have ‘zero’ funded hours recorded on the school census return. We use funded hours to calculate the early years block of the dedicated schools grant."
+  },
+  {
+   "id": "g010",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports used for funding – Pupil premium",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#pupil-premium",
+   "text": "Allows schools to check and verify the data in their autumn and spring school census, which will feed into the deprivation, service child and post looked-after children report elements of the pupil premium allocation."
+  },
+  {
+   "id": "g011",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports used for funding – Early years pupil premium",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#early-years-pupil-premium",
+   "text": "Allows schools to check and verify the data in their spring school census, which we use for the early years pupil premium allocations."
+  },
+  {
+   "id": "g012",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports used for funding – Learner funding and monitoring (FAM)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#learner-funding-and-monitoring-fam",
+   "text": "Allows schools to check and verify the data returned in each termly census on pupils in receipt of specific elements of the education recovery package."
+  },
+  {
+   "id": "g013",
+   "page": "Complete the school census: Check your data",
+   "section": "COLLECT reports used for funding – Post-16 funding reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#post-16-funding-reports",
+   "text": "Schools will also be able to access a series of funding reports in the autumn census. These reports show schools the data we will use for our post-16 funding calculations: funded student summary report; student detail report; 16 to 19 maths and English GCSE status by student; T Level students report;"
+  },
+  {
+   "id": "g014",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report guidance",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#duplicate-report-guidance",
+   "text": "Duplicate reports indicate pupils who are registered at more than one school. These reports look for duplicates across all pupils on roll in the current school census only. Reports will not look for duplicates between the school census and any other pupil level collections, such as the alternative provision census and early years census."
+  },
+  {
+   "id": "g015",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#duplicate-report-same-upn",
+   "text": "A unique pupil number (UPN) identifies each individual learner in England. Learners’ UPNs are intended to remain with them throughout their school career, regardless of any change in school or local authority. A duplicate UPN is one where more than one pupil registration shares the same UPN and the registrations sharing the UPN have an invalid combination of enrolment statuses."
+  },
+  {
+   "id": "g016",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – Example",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#example",
+   "text": "A pupil where the same UPN is recorded against 2 registrations with a main registration (‘M’) at one school and a subsidiary registration (‘S’) at another school is not a duplicate UPN. This is because it is a valid combination of enrolment status for dual-registered pupils. ‘M’ and ‘S’ is the only valid combinations of pupil enrolment status codes for pairs of duplicate UPNs. As unresolved duplicates will impact on funding allocations such as the dedicated schools grant and pupil premium, we expect local authorities, non-maintained special schools, academies and city technology colleges (CTCs) to work together to determine whether the pupils identified in this report are indeed the same pupil. Find a code to indicate pupil enrolment status."
+  },
+  {
+   "id": "g017",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available",
+   "text": "Local authorities can access reports through COLLECT showing: all pupils where a duplicate UPN has been identified within your own authority only; all pupils where a duplicate UPN has been identified within your authority and also in another authority; Each individual school will be able to run a duplicate report showing all pupils within their school where a duplicate UPN has been identified looking across all other schools."
+  },
+  {
+   "id": "g018",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – Identifying duplicates",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#identifying-duplicates",
+   "text": "For each on-roll pupil included within a return with a status of ‘loaded’ or above, the report will: check for another pupil record with the same UPN in the school census; identify UPNs where there is an invalid combination of enrolment statuses; For each duplicate UPN identified, the report will contain: local authority number; establishment number; COLLECT blade (school census); school name; UPN; pupil’s surname, forename and date of birth; enrolment status; entry date; school status; error description; The error description in the report explains the reason the UPN has been flagged as a duplicate. Enrolment status | Error number | Error message. C and C | 1 | A pupil cannot be solely registered at more than one school.. C and M | 2 | A pupil cannot be solely registered and have a main (dual registration).."
+  },
+  {
+   "id": "g019",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – Identifying duplicates",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#identifying-duplicates",
+   "text": "C and S | 3 | A pupil cannot be solely registered and have a subsidiary (dual registration).. M and M | 4 | A pupil cannot have more than one main (dual-registered) record.. S and S | 5 | A pupil would not normally have more than one subsidiary (dual-registered) record.. M and S | 6 | Date of births for pupils do not match.. C and F | 7 | A pupil cannot have an enrolment status of ‘F’ and also be solely registered at another school.. C and O | 8 | A pupil cannot have an enrolment status of ‘O’ and also be solely registered at another school.. M and F | 9 | A pupil cannot have an enrolment status of ‘F’ and also have a main registration at another school.. M and O | 10 | A pupil cannot have an enrolment status of ‘O’ and also have a main registration at another school.."
+  },
+  {
+   "id": "g020",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – Identifying duplicates",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#identifying-duplicates",
+   "text": "S and F | 11 | A pupil cannot have an enrolment status of ‘F’ and also have a subsidiary registration at another school.. S and O | 12 | A pupil cannot have an enrolment status of ‘O’ and also have a subsidiary registration at another school.. F and O | 13 | A pupil cannot have an enrolment status of ‘F’ and also have an enrolment status of ‘O’ at another school.. F and F | 14 | A pupil cannot have an enrolment status of ‘F’ at more than one school.. O and O | 15 | A pupil cannot have an enrolment status of ‘O’ at more than one school.."
+  },
+  {
+   "id": "g021",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – Correcting duplicates",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#correcting-duplicates",
+   "text": "To correct duplicates, schools should make the changes on their school management information system and re-submit. This makes sure the school’s system matches the position on COLLECT. Changes could include: changing the pupil’s registration code to produce a valid combination of enrolment status (for dual-registered pupils, the only valid combination is M and S); deleting the pupil record (only do this if pupil has been entered in error); moving the pupil record to ‘NoLongerOnRoll’ adding a date of leaving; if the pupil was permanently excluded, moving their record to ‘NoLongerOnRoll’, adding a date of leaving and creating an exclusion record; changing the UPN (only do this if the pupil UPN has been entered incorrectly);"
+  },
+  {
+   "id": "g022",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – No longer on roll",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#no-longer-on-roll",
+   "text": "If the pupil recorded on census left the school before the census date, it is important for attendance data requirements that the pupil is not deleted but moved to ‘NoLongerOnRoll’."
+  },
+  {
+   "id": "g023",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – Pupil does not arrive on expected start date",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#pupil-does-not-arrive-on-expected-start-date",
+   "text": "Schools should follow this process when a pupil does not arrive on the expected start date and has started at another school. School A (school expecting a pupil) enters pupil on admission register with enrolment status of C, F or O. School B (school where pupil actually starts) enters pupil on admission register with enrolment status of C, F or O. School A marks pupil as absent, no reason given (code N). School B marks pupil as present or absent in the normal way. It is unlawful to backdate a leaving date. School A marks the pupil as a leaver from the date that the pupil is found registered at another school. School A changes the enrolment status to S (dual subsidiary) (from the date of enrolment to the date of leaving). School B changes the enrolment status to M (dual main) (from the date of enrolment to the date agreed with school A that the pupil will be made a leaver at school A)."
+  },
+  {
+   "id": "g024",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same UPN – Pupil does not arrive on expected start date",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#pupil-does-not-arrive-on-expected-start-date",
+   "text": "The enrolment status reverts to C, F or O from the date that the pupil is marked as a leaver from school A. Step 4 is the procedural change that takes place, recognising that the pupil was registered at 2 establishments for the period in question. School A marks any possible session as code D. The pupil would be shown as dual-registered with 0 possible sessions. School B doesn’t need to make any more changes to the attendance register. Schools, and their MIS systems, are not required to hold a ‘history’ for enrolment status. As a result, it may not be necessary for school B to make any change to the enrolment status for the period of the dual registration if that will not be stored in the MIS system. School B should keep a manual note to this effect."
+  },
+  {
+   "id": "g025",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same person different UPN",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#duplicate-report-same-person-different-upn",
+   "text": "The ‘duplicate report – same person different UPN’ report includes all cases where there appears to be duplication of a pupil based on the characteristics - for example, surname, forename, middle name, date of birth and gender - but where different UPNs are present. Where the match is correct and it is the same pupil, they should have the same UPN. All enrolment statuses and pupils on and off roll are included in this report."
+  },
+  {
+   "id": "g026",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same person different UPN – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available-1",
+   "text": "Local authorities can access reports through COLLECT showing: all pupils where a duplicate pupil has been identified within your own authority; all pupils where a duplicate pupil has been identified within your authority and also in another authority; Each individual school is able to run a duplicate report showing all pupils within their school where a duplicate pupil has been identified, looking across all other schools."
+  },
+  {
+   "id": "g027",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same person different UPN – Identifying duplicates",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#identifying-duplicates-1",
+   "text": "For each duplicate pupil identified, the report will contain: local authority number; establishment number; school name; UPN; Pupil’s surname, forename, middle names, date of birth and gender; enrolment status; entry date; leaving date; on/off roll; school status;"
+  },
+  {
+   "id": "g028",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same person different UPN – Correcting duplicates",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#correcting-duplicates-1",
+   "text": "To correct duplicates, schools should make the changes on their school management information system and re-submit. This ensures the school’s system matches the position on COLLECT. Where it is the same pupil, they should have the same UPN and you will need to amend one record. The 2 records should also have the correct combination of enrolment statuses otherwise they will then appear on the duplicate UPN report, so if dual-registered, one registration should have a dual main registration (‘M’) and the other should have a dual subsidiary registration (‘S’). Changes could include: same pupil: change one of the UPNs; same pupil and pupil is dual-registered: change one of the UPNs and make sure the pupil is recorded as dual main at one registration and dual subsidiary at the other; same pupil but pupil is off roll: one record to be moved to ‘NoLongerOnRoll’ with date of leaving provided and change one of the UPNs; pupil was permanently excluded: pupil record to be moved to ‘NoLongerOnRoll’, date of leaving provided, create an exclusion record and change one of the UPNs; one record is entered in error: delete one of the records; different pupil: report back as false duplicate;"
+  },
+  {
+   "id": "g029",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same person different UPN – False matches",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#false-matches",
+   "text": "If the 2 duplicate records are in fact different pupils and the match is incorrect, you can notify us of false matches and we will build these into COLLECT and take them into account for future reports and censuses. This will save you checking the same pupil every census. To notify us of false duplicates, export your report and then simply put in ‘F’ after the last column on your duplicate pupils’ sheet after each pupil to indicate that the pair of duplicates is a false match and it is different pupils. Save the file and return to us using the S2S site at any time during a census. We will update the list in COLLECT once a week, so you may not notice a change on your report immediately."
+  },
+  {
+   "id": "g030",
+   "page": "Complete the school census: Check your data",
+   "section": "Duplicate report: same person different UPN – False matches",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#false-matches",
+   "text": "To use the S2S website, you’ll need to follow this file-naming convention: local authorities: LALLLL_DFESXXX_DupPupils.ext - LA is your 3-digit local authority number and ext is the file extension - for example, xls, csv, txt; schools: LASSSS_DFESXXX_DupPupils.ext - LASSSS is your 3-digit local authority number followed by your 4-digit DfE establishment number, and ext is the file extension - for example, xls, csv, txt; When uploading generic files to S2S, you should follow government security standards. If you need help transferring data using S2S, contact us using our data collections service request form."
+  },
+  {
+   "id": "g031",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority funding reports guidance - autumn 2026",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#local-authority-funding-reports-guidance---autumn-2026",
+   "text": "The COLLECT funding report will contain a full breakdown of the pupil numbers from the autumn 2026 school census. We will use this in the calculation of the schools block element of your dedicated schools grant allocation for 2027 to 2028. The funding reports should update daily and take into account the duplicates report. It reflects the position from COLLECT as at close the previous working day."
+  },
+  {
+   "id": "g032",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority funding reports guidance - autumn 2026 – 2027 to 2028 dedicated schools grant allocation: schools block",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-2028-dedicated-schools-grant-allocation-schools-block",
+   "text": "The funding methodology for 2027 to 2028 has not changed from 2026 to 2027. The schools block of the 2027 to 2028 dedicated schools grant allocation will again be calculated based on sole and dual main registered pupils attending local authority maintained nursery, primary and secondary schools and mainstream academies who are: aged 4 and above as at 31 August 2026 in national curriculum year group reception to year 11 at the time of the census; aged 4 to 15 as at 31 August 2026 where national curriculum year groups do not apply (those in national curriculum year group X) at the time of the census; All pupils will be funded as one full-time equivalent irrespective of the full-time/part-time status or funded hours recorded on the census."
+  },
+  {
+   "id": "g033",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority funding reports guidance - autumn 2026 – 2027 to 2028 growth funding",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-2028-growth-funding",
+   "text": "Growth funding enables local authorities to support schools with significant in-year pupil growth that is not otherwise immediately recognised by the current lagged funding system. Local authorities may also retain a small fund to support schools with temporarily falling rolls. Local authorities will continue to manage their growth funding locally in 2027 to 2028 as they did in 2026 to 2027. Although growth allocations for 2027 to 2028 will be based on pupil data from the autumn census, the pupil numbers that will be used in the calculation of this growth funding allocated are not included within the COLLECT funding report. Technical details on the growth methodology are set out in annex B of the 2026 to 2027 schools national funding formula technical note."
+  },
+  {
+   "id": "g034",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority funding reports guidance - autumn 2026 – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available-2",
+   "text": "There are 2 versions of this report available for local authorities to run. This version of the funding report will include data from schools whose return status is ‘approved’ or above. It will reflect the data which we use in your dedicated schools grant allocation. We will only fund based on data which has been approved by local authorities. This version of the funding report will be identical in format to the funding report run against ‘approved’ data but will include all loaded data from schools in your local authority. As the data may change at the loaded and submitted stage, do not send queries about discrepancies in the data in your funding report until the returns are at the ‘approved’ stage."
+  },
+  {
+   "id": "g035",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority funding reports guidance - autumn 2026 – How to use the local authority funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#how-to-use-the-local-authority-funding-report",
+   "text": "You should check and verify these funding reports with local authority finance officers before the autumn census database closes. It’s not possible to make amendments to your return after this date."
+  },
+  {
+   "id": "g036",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority funding reports guidance - autumn 2026 – Queries about the funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#queries-about-the-funding-report",
+   "text": "If you have any queries about the use of school census data for school funding, complete a service request form."
+  },
+  {
+   "id": "g037",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-funding-reports---autumn-2026",
+   "text": "Providers should use the student detail report to check that they are applying the core aim flag correctly. Some providers have been making significant errors in this field, which can negatively effect funding. Further information can be found in the document Removing the core aim fix for 2027 to 2028 allocations. We base post-16 funding allocations on census data from individual institutions, so returning accurate data is a key factor in ensuring that you receive the right allocation. The reports are based on the data you submitted in your autumn census, and will help you check, validate and quality assure your submission. We have worked hard to ensure these reports reflect the 16 to 19 funding methodology as closely as possible. The categories and values shown in the reports are indicative and will not necessarily directly match those in your 16 to 19 allocation."
+  },
+  {
+   "id": "g038",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-funding-reports---autumn-2026",
+   "text": "Each report is split into 2 sections: study programmes; T Levels; We identify programmes with the programme type field (T Levels must have the technical qualification (TQ) as the core aim). The programme type field is not used to identify academic and vocational study programmes, for which we still use qualification type and core aim (for vocational programmes). If you have questions about the reports or 16 to 19 funding policy and methodology, use the customer help portal. You can also find further information in the: interactive post-16 school census tool; post-16 funding rates and formula guidance; funding rules for post-16 provision; maths and English condition of funding guidance; guidance on how T Levels are funded;"
+  },
+  {
+   "id": "g039",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 funded student summary reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-funded-student-summary-reports",
+   "text": "The 16 to 19 funded student summary reports show the number of students who are eligible for 16 to 19 funding, according to the data returned in the census. The students are grouped according to their funding line type and their funding band. The reports only show students: whose enrolment status is current (C) or main (M) - students with dual subsidiary status (S) are funded through other institutions’ allocations and students with guest status (G) are excluded from the census return; who have stayed on their study programmes long enough to count as valid starts - you can find more information on this in the ‘student numbers’ and ‘SN examples’ sections of the interactive post-16 school census tool; who are recorded in national curriculum years 12, 13, or 14 in the relevant academic year; who have learning aims in the relevant academic year;"
+  },
+  {
+   "id": "g040",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 funded student summary reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-funded-student-summary-reports",
+   "text": "The reports split the number of students into 3 categories by funding line type. This allows you to make sure that students are correctly recorded in the census with regard to their age and special educational needs (SEN) provision. 16 to 19 students (including high-needs students). All 16- to 19-year-old students are included in this funding line type, regardless of their SEN provision indicator. 19 to 24 students with an education, health and care (EHC) plan. 19- to 24-year-old students not recorded as having an EHC plan will be placed in the ‘19+ continuing students’ funding line. 19+ continuing students (excluding students with an EHC plan). This category includes any 19- to 24-year-old students not recorded as having an EHC plan. The reports also split students by funding band, within funding line types."
+  },
+  {
+   "id": "g041",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 funded student summary reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-funded-student-summary-reports",
+   "text": "This allows you to make sure that the student’s planned hours are correctly recorded in the census. Funding band is determined by the total of planned learning hours and planned employability, enrichment and pastoral hours. The report uses these fields from your census return: planned learning hours (previous year or current year); planned employability, enrichment and pastoral hours (previous year or current year); T Level planned hours; T Level planned employability, enrichment and pastoral hours; enrolment status; learning start date; learning planned end date; learning actual end date; pupil date of birth; SEN provision; top-up funding indicator; actual national curriculum year; programme type;"
+  },
+  {
+   "id": "g042",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 student detail reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-student-detail-reports",
+   "text": "The 16 to 19 student detail reports show all students who are recorded in the census with basic post 16 eligibility, regardless of whether they qualify as a start or not. This is different to the 16 to 19 funded student summary reports, which only show students who are valid starts. The reports use the same other criteria as the 16 to 19 funded student summary report. They show students: whose enrolment status is current (C) or main (M); who are recorded in national curriculum years 12, 13, or 14 in the relevant academic year; who have learning aims in the relevant academic year; They show information for each student, grouped according to their funding line type. The reports show: unique pupil number (UPN); student’s surname, forename and date of birth; planned learning hours or T Level planned hours;"
+  },
+  {
+   "id": "g043",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 student detail reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-student-detail-reports",
+   "text": "planned employability, enrichment and pastoral hours or T Level planned employability, enrichment and pastoral hours; total planned hours – planned learning hours plus planned employability, enrichment and pastoral hours; funding band, which is determined by the total planned hours or T Level planned learning hours plus T Level planned employability, enrichment and pastoral hours; whether the student qualifies for funding (students who qualify for funding are shown with the status of ‘1’, students who do not qualify are shown with the status of ‘0’); national curriculum year – we only include students in the reports when they are in years 12, 13, and 14; any disadvantage block 1 funding – this field shows you the disadvantage uplift each student generates based on their home postcode;"
+  },
+  {
+   "id": "g044",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 student detail reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-student-detail-reports",
+   "text": "any instances of disadvantage block 2 – this information is from the values you returned in the English and maths prior attainment year group fields; programme type (academic or vocational) – if you think a student has an incorrect programme type in this field, you should review the recording of your core aims and learning aim status; programme cost weighting – this field shows you the programme cost weighting uplift attracted by your students undertaking vocational study programmes; retention – if you have students who are not retained whom you expected to be retained, you should check you have recorded a core aim for an academic programme, and that the student does not have a vocational core aim; English and maths funding (instances) – shown only in the current year report."
+  },
+  {
+   "id": "g045",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 student detail reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-student-detail-reports",
+   "text": "Each subject where the student does not have a GCSE grade of C/4 or higher counts as an instance and therefore the maximum number of instances is 2; You can find more information in the post-16 funding rates and formula guidance. The report uses these fields from your census return: unique learner number (ULN); unique pupil number (UPN); former UPN; pupil surname; pupil forename; pupil date of birth; planned learning hours (previous year or current year); planned employability, enrichment and pastoral hours (previous year or current year); T Level planned hours; T Level planned employability, enrichment and pastoral hours; SEN provision; top-up funding indicator; actual national curriculum year; national curriculum year leaving; pupil enrolment status; qualification number; learning aim start date; learning aim planned end date; learning aim actual end date; learning aim status;"
+  },
+  {
+   "id": "g046",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 student detail reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-student-detail-reports",
+   "text": "core aim; postcode; programme type;"
+  },
+  {
+   "id": "g047",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 maths and English GCSE status by student",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-maths-and-english-gcse-status-by-student",
+   "text": "The 16 to 19 maths and English GCSE status by student reports show the maths and English statuses for individual students according to the condition of funding rules. The reports show students: whose enrolment status is current (C) or main (M); who have stayed on their study programmes long enough to count as valid starts; who are recorded in national curriculum years 12, 13, or 14 in the relevant academic year; who have learning aims in the relevant academic year; They show information for each student, grouped according to their funding line type. The report shows: unique pupil number (UPN); surname; forename; date of birth; maths status; English status; GCSE maths prior attainment; maths exemption; maths minimum hours (code MMH); GCSE English prior attainment; English exemption; English minimum hours (code EMH);"
+  },
+  {
+   "id": "g048",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 maths and English GCSE status by student",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-maths-and-english-gcse-status-by-student",
+   "text": "The maths/English field of the reports will show one of the following statuses. Condition of funding does not apply - for students you record on small part-time study programmes (under 150 hours per year), and for students who are aged 15 or under. Exempt from the GCSE maths/English A* to C or 9-4 requirement - for students you record as being exempt from the condition of funding. Has maths/English, studying maths/English - the student has met the condition of funding through prior attainment, but is also studying for a valid qualification for the condition of funding. This status is most likely to show when a student is studying for an A level in maths or English, as these are valid qualifications for the condition of funding."
+  },
+  {
+   "id": "g049",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 maths and English GCSE status by student",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-maths-and-english-gcse-status-by-student",
+   "text": "Has maths/English, not studying maths/English - the student has met the condition of funding through prior attainment and is not undertaking a valid maths/English qualification. Has maths/English GCSE grade D/3, not studying GCSE maths/English - students who start a new full time programme who hold a grade D or grade 3 in the relevant subject must study for a valid GCSE qualification rather than a stepping stone qualification, such as functional skills. These students will not attract full funding when your allocation is calculated. Has English below GCSE grade D or grade 3, holds maths/English FSL2 pass - students who do not have a GCSE at grade C or grade 4 in maths or English meet the condition of funding if they have achieved a level 2 functional skill in the subject."
+  },
+  {
+   "id": "g050",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 maths and English GCSE status by student",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-maths-and-english-gcse-status-by-student",
+   "text": "Doesn’t have maths/English, studying maths/English - the student meets the condition of funding not through prior attainment but because they are studying a valid qualification for the condition of funding. Doesn’t have maths/English, not studying maths/English - students who do not have at least a GCSE grade C or grade 4 in the relevant subject and who are not studying for a valid condition of funding qualification do not meet the condition. These students will not attract full funding when your allocation is calculated. We will use the new minimum hours funding and monitoring (FAM) codes when calculating the statuses. A student without a grade 4 or the equivalent in either subject must have the minimum hours FAM returned to confirm whether or not they have the required hours in their timetable."
+  },
+  {
+   "id": "g051",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 maths and English GCSE status by student",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-maths-and-english-gcse-status-by-student",
+   "text": "If they do not have the minimum hours for the subject, they will have one of the ‘not studying maths/English’ statuses even if they fulfil the other criteria to meet the condition. The reports use these fields from your census return: unique learner number (ULN); unique pupil number (UPN); former UPN; pupil surname; pupil forename; pupil date of birth; planned learning hours (previous year or current year); planned employability, enrichment and pastoral hours (previous year or current year); SEN provision; top-up funding indicator; actual national curriculum year; pupil enrolment status; learning aim start date; learning aim planned end date; learning aim actual end date; maths GCSE highest prior attainment (previous year or current year); maths GCSE funding exemption; maths minimum hours funding and monitoring (FAM) code (MMH);"
+  },
+  {
+   "id": "g052",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 maths and English GCSE status by student",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-maths-and-english-gcse-status-by-student",
+   "text": "English GCSE highest prior attainment (previous year or current year); English GCSE funding exemption; English minimum hours funding and monitoring (FAM) code (EMH); qualification accreditation number; The report also uses qualification reference data to determine whether: the maths/English qualification is valid for the condition of funding or not; the qualification is valid for the period during which the student is studying for it; the qualification is a GCSE or equivalent, or a stepping stone;"
+  },
+  {
+   "id": "g053",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 T Level student report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-t-level-student-report",
+   "text": "The 16 to 19 T Level student reports shows T level students grouped by their T Level technical qualification and occupational specialism, according to the data submitted in your census return. If you do not have any T Level students, the report will still run, but it will not return any data. The reports show students: who have the relevant elements to show that they are doing a T Level programme: their latest programme aim (ZPROG001) has the T Level programme type (code 31), and their latest core aim is a T level qualification (LARS learning aim ref type = 1468) and has the T Level programme type (code 31); whose enrolment status is current (C) or main (M); who are recorded in national curriculum years 12, 13, or 14 in the relevant academic year; who have learning aims in the relevant academic year;"
+  },
+  {
+   "id": "g054",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 T Level student report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-t-level-student-report",
+   "text": "Students will have their funding band highlighted in red when their T Level planned hours are lower than the minimum hours set for the T Level. Students will have their planned end date highlighted in red when their programme is shorter than 18 months. Usually, a T Level programme lasts 2 years. The reports show information for each student, grouped according to their T Level technical qualification and their T Level occupational specialism. Students who do not have an occupational specialism recorded will show with their T Level technical qualification and the note ‘No occupational specialism recorded’. The report shows: unique pupil number (UPN); surname; forename; T Level total hours (T Level learning hours plus enrichment, employability and pastoral (EEP) hours); funding band; programme start date; programme planned end date; programme actual end date;"
+  },
+  {
+   "id": "g055",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – 16 to 19 T Level student report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#to-19-t-level-student-report",
+   "text": "We only fund T Level students on the latest T Level programme recorded in the funding year. You can use this T Level report to ensure that each T Level student is recorded and being funded for the expected T Level programme, specialism and funding band."
+  },
+  {
+   "id": "g056",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – Correcting data errors highlighted by the reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#correcting-data-errors-highlighted-by-the-reports",
+   "text": "An out-of-date maths or English qualification will not count towards the condition of funding, so the student will not be compliant. You should check: that all qualifications recorded using the correct qualification number for the course; that all qualification numbers are in date by making sure the start date of the aim falls between the funding validity start and end dates – you can find these dates in QAN Web Services (QWS) and find a learning aim; Your planned hours should reflect the planned activity for the academic year covering both qualification and non-qualification activity in the relevant fields. If you do not return any planned hours for a student, that student won’t generate any funding."
+  },
+  {
+   "id": "g057",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – Correcting data errors highlighted by the reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#correcting-data-errors-highlighted-by-the-reports",
+   "text": "Under-recording planned hours (often a result of recording qualification hours but not non-qualification hours) is likely to result in a student being funded at a lower level than they should be. You should also check you have correctly recorded any high-needs students in receipt of element 3 top-up funding using the top-up funding indicator. You should make sure that the hours recorded for both years are correct. We will use the information in the previous year fields to calculate the funding bands used for your allocation. If the information is incorrect, this may have a negative effect on your allocation, as the calculation puts students in the wrong funding bands. You should check that you have: recorded the correct year for each date;"
+  },
+  {
+   "id": "g058",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – Correcting data errors highlighted by the reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#correcting-data-errors-highlighted-by-the-reports",
+   "text": "recorded any learning aims spanning more than one academic year with the start and end dates reflecting this multi-year delivery and not as separate learning aims for each year; Prior attainment grades indicate whether or not a student needs to take approved maths and/or English qualifications to meet the condition of funding. If the grade is missing, we assume the student does not hold the relevant qualification and has to take an approved qualification. If the student is not enrolled on a suitable qualification or an incorrect prior attainment is recorded, they will not meet the condition of funding. When a student transfers (for example, they stop studying one qualification and take up another in its place, while staying at the same institution), you must record them with learning aim status 4."
+  },
+  {
+   "id": "g059",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – Correcting data errors highlighted by the reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#correcting-data-errors-highlighted-by-the-reports",
+   "text": "If you record them with status 3 (withdrawn), the elements that use the status may be incorrectly calculated. We use the core aim to determine if a student’s programme is academic or vocational (those with a core aim are vocational and those without are academic), and which retention criteria we apply. You must ensure only students who are following a vocational programme have a core aim and those on academic programmes do not have a core aim recorded. You can find more information on recording core aims in the interactive post-16 school census tool. We use the new programme type code to categorise all types of study programme. You must record the programme type for every learning aim, taking particular care with the core aim and the programme aim as these are key drivers for funding. It is also more likely for errors to occur when students do more than one programme."
+  },
+  {
+   "id": "g060",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – Correcting data errors highlighted by the reports",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#correcting-data-errors-highlighted-by-the-reports",
+   "text": "You can find more details and examples of other errors in the interactive post-16 school census tool."
+  },
+  {
+   "id": "g061",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – Recording T Levels correctly",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#recording-t-levels-correctly",
+   "text": "We have noted a higher than average number of errors in recording T Levels. We encourage schools to check T Level students’ information in the reports correctly, and to resolve validation errors that occur when submitting the census. Detailed information on recording T Levels is available. The hours in the T Level planned hours fields must cover the hours for the full T Level programme – that is, the hours planned for all years of the programme. If you return study programme planned hours rather than T Level hours, the student cannot be funded in the higher T Level bands. You must record qualification numbers (QNs) for all the elements of a T Level: T Level qualification; T Level occupational specialism (QN starting with ZTLOS); T Level industry placement; T Level programme aim; The T Level qualification must be the core aim."
+  },
+  {
+   "id": "g062",
+   "page": "Complete the school census: Check your data",
+   "section": "16 to 19 funding reports - autumn 2026 – Recording T Levels correctly",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#recording-t-levels-correctly",
+   "text": "If you do not record a QN for the occupational specialism, we cannot select the correct funding band and programme cost weighting and the student will generate less funding. We use the new programme type code to identify T Levels. If the T Level technical qualification (TQ) is not the core aim and does not have the correct programme type code, a student will be counted as studying on a study programme and will not be funded in the higher T Level funding bands. You can find more details and examples of other errors in the interactive post-16 school census tool."
+  },
+  {
+   "id": "g063",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#local-authority-early-years-funding-report-guidance---spring-2027",
+   "text": "The COLLECT funding report will contain a full breakdown of the pupil numbers from the 2027 spring school census. We will use this to calculate the early years block element of your dedicated schools grant (DSG) allocation for the 2027 to 2028 financial year. The funding reports should update daily and take into account the duplicates report. It reflects the position from COLLECT as at close the previous working day."
+  },
+  {
+   "id": "g064",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027 – School funding arrangements for 2027 to 2028",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#school-funding-arrangements-for-2027-to-2028",
+   "text": "For the 2027 to 2028 financial year, the DSG will be split into 3 main blocks of funding: schools; early years; high needs; Only the early years’ block will be allocated based on the spring 2027 school census. The schools’ block has already been funded using the completed autumn 2026 census collection."
+  },
+  {
+   "id": "g065",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027 – Funding calculations",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#funding-calculations",
+   "text": "Early years funding streams are calculated based on the numbers of pupils attending from: local-authority-maintained nurseries; primary, secondary and all-through schools; all mainstream academies (excluding special academies, AP academies and AP free schools); The funding for all early years entitlements will be split between any unresolved duplicate UPNs. Data is used on pupils aged 2 at 31 December 2026 (born between 1 January 2024 and 31 December 2025) in all year groups. The part-time equivalent number of pupils aged under 5 is based on the funded hours recorded on the autumn school census. It is not based on the full-time/part-time indicator. To calculate funding, we use your data on: pupils aged 3 at 31 December 2025 (born between 1 January 2023 and 31 December 2023) in all year groups;"
+  },
+  {
+   "id": "g066",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027 – Funding calculations",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#funding-calculations",
+   "text": "pupils aged 3 at 31 August 2026, but 4 by 31 December 2026 (rising 4s) (born between 1 September 2022 and 31 December 2022) in all year groups; pupils aged 4 and above as at 31 August 2026 (born between 1 January 2022 and 31 August 2022) in national curriculum year group E1, E2, N1 and N2 at the time of the census; The part-time equivalent number of pupils aged under 5 is based on the funded hours recorded on the spring school census. It is not based on the full-time/part-time indicator. To calculate funding, we use your data on: pupils aged 3 at 31 December 2026 (born between 1 January 2023 and 31 December 2023) in all year groups; pupils aged 3 at 31 August 2026, but 4 by 31 December 2026 (rising 4s) (born between 1 September 2022 and 31 December 2022) in all year groups;"
+  },
+  {
+   "id": "g067",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027 – Funding calculations",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#funding-calculations",
+   "text": "pupils aged 4 and above as at 31 August 2026 (born between 1 January 2022 and 31 August 2022) in national curriculum year group E1, E2, N1 and N2 at the time of the census; The part-time equivalent number of pupils aged under 5 is based on: the return of an eligibility code; the extended hours recorded in the census; It is not based on the full-time/part-time indicator."
+  },
+  {
+   "id": "g068",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027 – Early years expanded entitlement for 9 months to 2-year-old children",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#early-years-expanded-entitlement-for-9-months-to-2-year-old-children",
+   "text": "To calculate funding, we use your data on: pupils aged 9 months to 1-year-old (born between 1 January 2025 and 31 March 2026) in all year groups; pupils aged 2 at 31 December 2026 (born between 1 January 2024 and 31 December 2024); The part-time equivalent number of pupils aged under 5 is based on: the return of an eligibility code; the expanded hours recorded in the census; It is not based on the full-time/part-time indicator."
+  },
+  {
+   "id": "g069",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027 – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available-3",
+   "text": "There are 2 versions of this report available for local authorities to run. This version of the funding report will include data from schools whose return status is ‘approved’ or above. It will reflect the data which we use in your dedicated schools grant allocation. We will only fund based on data which has been approved by local authorities. This version of the funding report will be identical in format to the funding report run against ‘approved’ data but will include all loaded data from schools in your local authority. As the data may change at the loaded and submitted stage, do not send queries about discrepancies in the data in your funding report until the returns are at the ‘approved’ stage."
+  },
+  {
+   "id": "g070",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027 – How to use the local authority funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#how-to-use-the-local-authority-funding-report-1",
+   "text": "You should check and verify these funding reports with local authority finance officers before the autumn census database closes. It will not be possible to make amendments to your return after this date."
+  },
+  {
+   "id": "g071",
+   "page": "Complete the school census: Check your data",
+   "section": "Local authority early years funding report guidance - spring 2027 – Queries about the funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#queries-about-the-funding-report-1",
+   "text": "If you have any queries about the use of school census data for school funding, complete a service request form."
+  },
+  {
+   "id": "g072",
+   "page": "Complete the school census: Check your data",
+   "section": "Early years pupil premium funding report guidance - spring 2027",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#early-years-pupil-premium-funding-report-guidance---spring-2027",
+   "text": "The COLLECT funding reports will contain a summary of the numbers of pupils in receipt of the early years pupil premium as reported on the 2026 spring census. The funding reports should update daily and take into account the duplicates report. It reflects the position from COLLECT as at close the previous working day."
+  },
+  {
+   "id": "g073",
+   "page": "Complete the school census: Check your data",
+   "section": "Early years pupil premium funding report guidance - spring 2027 – Pupils eligible for the 2027 to 2028 early years pupil premium",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#pupils-eligible-for-the-2027-to-2028-early-years-pupil-premium",
+   "text": "To calculate funding, we look at the pupils you have recorded as eligible for the early years pupil premium, who are: aged 9 months to one year old (born between 1 January 2025 and 31 March 2026) in all national curriculum year groups; aged 2 (born between 1 January 2024 and 31 December 2024) in all national curriculum year groups; aged 3 (born between 1 September 2022 and 31 December 2023) in all national curriculum year groups; aged 4 (born between 1 January 2022 and 31 August 2022) in national curriculum year group E1, E2, N1 or N2; Pupil numbers are calculated based on the funded hours recorded on the spring school census. It is not based on the full-time/part-time indicator. We also take into account the duplicate report (funding for unresolved duplicate UPNs will be halved)."
+  },
+  {
+   "id": "g074",
+   "page": "Complete the school census: Check your data",
+   "section": "Early years pupil premium funding report guidance - spring 2027 – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available-4",
+   "text": "There will be 2 reports available for each local authority: Local authority level funding report for early years pupil premium; Local authority school level funding report for early years pupil premium (containing a list of all schools and PRUs in the local authority); There are 2 versions of these reports available for local authorities to run. This version of the funding report will include data from schools whose return status is ‘approved’ or above. It will reflect the data which we use in your early years pupil premium allocation. We will only fund based on data which has been approved by local authorities. This version of the funding report will be identical in format to the funding report run against ‘approved’ data but will include all loaded data from schools in your local authority. There will also be one report available for each individual school and PRU, which will be available as soon as the data has been loaded onto COLLECT. As the data may change at the loaded and submitted stage, do not send queries about discrepancies in the data in your funding report until the returns are at the ‘approved’ stage."
+  },
+  {
+   "id": "g075",
+   "page": "Complete the school census: Check your data",
+   "section": "Early years pupil premium funding report guidance - spring 2027 – How to use the local authority funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#how-to-use-the-local-authority-funding-report-2",
+   "text": "You should check and verify these funding reports with local authority finance officers before the spring census database closes. It will not be possible to make amendments to your return after this date."
+  },
+  {
+   "id": "g076",
+   "page": "Complete the school census: Check your data",
+   "section": "Early years pupil premium funding report guidance - spring 2027 – Queries about the funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#queries-about-the-funding-report-2",
+   "text": "If you have any queries about the use of school census data for school funding, complete a data collections service request form."
+  },
+  {
+   "id": "g077",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#pupil-premium-funding-report-guidance---autumn-2026",
+   "text": "The COLLECT funding reports will contain a summary of the numbers of pupils reported on the 2026 autumn school census in maintained schools as well as mainstream and special academies and free schools with either: a period of FSM eligibility since the previous census; recorded as a service child on census day; recorded with an adopted from care value of either: code A: not looked after - adoption from England and Wales code G: not looked after - special guardianship order (SGO) from England and Wales code R: not looked after - residence order (RO) from England and Wales, residence orders were replaced by child arrangements orders in April 2014 code C: not looked after - child arrangement order (CAO) from England and Wales code O: not looked after - adopted from state care outside of England and Wales; The funding reports should update daily and take into account the duplicates report. It reflects the position from COLLECT as at close the previous working day."
+  },
+  {
+   "id": "g078",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – Eligible pupils",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#eligible-pupils",
+   "text": "To calculate the numbers of pupils eligible for pupil premium, we look at pupils you have recorded on the school census as: service children; eligible for FSM; adopted from care or leaving care under a special guardianship order, a residence order or a child arrangement order; Funding pupil numbers will be calculated on the same basis as those for the dedicated schools grant. The duplicate report will also be taken into account (funding for unresolved duplicate UPNs will be halved). Pupils whose registration status is ‘C’, ‘M’, ‘F’ and ‘O’ from the school census are included (‘F’ and ‘O’ enrolment status are only relevant to PRUs). All pupils will be counted as one full-time equivalent irrespective of the full-time/part-time status or funded hours recorded on the census. The funding will be split between any unresolved duplicate UPNs."
+  },
+  {
+   "id": "g079",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – Deprivation pupil premium",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#deprivation-pupil-premium",
+   "text": "The 2027 to 2028 deprivation pupil premium will be allocated to pupils on roll in autumn 2026 who have been eligible for free school meals on any pupil level census since spring 2021 (known as FSM ever 6). It is not possible to provide a COLLECT report during the live census collection period containing details of these pupil numbers for a particular school or local authority. The COLLECT free school meals report will only include those pupils reported with a period of free school meal eligibility on the 2026 autumn school census."
+  },
+  {
+   "id": "g080",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – Service child pupil premium",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#service-child-pupil-premium",
+   "text": "For 2027 to 2028, the service child pupil premium will be based on pupils recorded on roll in the autumn 2026 school census who are either: recorded as a service child at any point since spring 2021; in receipt of a War Pension Scheme or Armed Forces and Reserve Forces Compensation Scheme pension from the Ministry of Defence (MoD) as a result of injury, illness or death caused by service; We only expect you to return those pupils currently classed as service children as at census day. We will then use the information in the national pupil database and Ministry of Defence child pension data to determine the actual numbers of pupils eligible for the service child premium. It is not possible to provide a COLLECT report during the live census collection period containing details of the service child ever pupil numbers for a particular school or local authority."
+  },
+  {
+   "id": "g081",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – Service child pupil premium",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#service-child-pupil-premium",
+   "text": "The COLLECT service child report will only include pupils currently reported as a service child on the 2026 autumn school census. It will not include: pupils not currently service children, based on the autumn 2026 census, who have previously been in receipt of the service child premium; pupils in receipt of a pension from the Ministry of Defence;"
+  },
+  {
+   "id": "g082",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – Adopted from care pupil premium",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#adopted-from-care-pupil-premium",
+   "text": "The adopted from care pupil premium will be paid to those pupils on roll on the autumn school census who: were looked after immediately before adoption; left care on a special guardianship order (SGO); left care on a residence order (RO); left care on a child arrangement order (CAO);"
+  },
+  {
+   "id": "g083",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available-5",
+   "text": "There will be 4 reports available for each local authority: Local authority level funding report for deprivation pupil premium; Local authority level funding report for service child pupil premium; Local authority level funding report for adopted from care pupil premium; Local authority school level funding report for pupil premium (containing a list of all schools in the local authority); There are 2 versions of each report available for local authorities to run. This version of the funding report will include data from schools whose return status is ‘approved’ or above. It will reflect the data we use in your pupil premium allocation. We will only fund based on data that has been approved by local authorities."
+  },
+  {
+   "id": "g084",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available-5",
+   "text": "This version of the funding report will be identical in format to the funding report run against ‘approved’ data, but will include all loaded data from schools in your local authority. There will also be one report available for each individual school, which will be available as soon as the data has been loaded onto COLLECT. As the data may change at the loaded and submitted stage, do not send queries about discrepancies in the data in your funding report until the returns are at the ‘approved’ stage."
+  },
+  {
+   "id": "g085",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – How to use the funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#how-to-use-the-funding-report",
+   "text": "You should check and verify these funding reports with local authority finance officers before the autumn census database closes. It’s not possible to make amendments to your return after this date."
+  },
+  {
+   "id": "g086",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - autumn 2026 – Queries about the funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#queries-about-the-funding-report-3",
+   "text": "If you have any queries about the use of school census data for school funding, complete a service request form."
+  },
+  {
+   "id": "g087",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#pupil-premium-funding-report-guidance---spring-2027",
+   "text": "The COLLECT funding reports will contain a summary of the numbers of pupils reported on the spring 2027 school census in pupil referral units (PRUs), alternative provision academies and free schools with either: a period of FSM eligibility since the previous census; recorded as a service child on census day; recorded with an adopted from care value of either: code A: not looked after - adoption from England and Wales code G: not looked after - special guardianship order (SGO) from England and Wales code R: not looked after - residence order (RO) from England and Wales, residence orders were replaced by child arrangements orders in April 2014 code C: not looked after – child arrangement order (CAO) from England and Wales code O: not looked after – adopted from state care outside of England and Wales; The funding reports should update daily and take into account the duplicates report. It reflects the position from COLLECT as at close the previous working day."
+  },
+  {
+   "id": "g088",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027 – Eligible pupils",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#eligible-pupils-1",
+   "text": "To calculate the numbers of pupils eligible for pupil premium, we look at pupils you have recorded on the school census as: service children; eligible for FSM; adopted from care or leaving care under a special guardianship order, a residence order or a child arrangement order; Funding pupil numbers will be calculated on the same basis as those for the dedicated schools grant. The duplicate report will also be taken into account (funding for unresolved duplicate UPNs will be halved). Pupils whose registration status is ‘C’, ‘M’, ‘F’ and ‘O’ from the school census are included (‘F’ and ‘O’ enrolment status are only relevant to PRUs). All pupils will be counted as one full-time equivalent irrespective of the full-time/part-time status or funded hours recorded on the census. The funding will be split between any unresolved duplicate UPNs."
+  },
+  {
+   "id": "g089",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027 – Eligible pupils",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#eligible-pupils-1",
+   "text": "The 2027 to 2028 deprivation pupil premium will be allocated to pupils on roll in January 2026 who have been eligible for free school meals on any pupil level census since summer 2021 (known as FSM ever 6). The national pupil database will be used to map the history of FSM eligibility for each pupil on roll in the January collections. This will determine the actual numbers of ‘Ever FSM’ pupils eligible for the pupil premium. It is not possible to provide a COLLECT report during the live census collection period containing details of these pupil numbers for a particular school or local authority. The COLLECT free school meals report will only include those pupils reported with a period of FSM eligibility on the 2027 spring school census."
+  },
+  {
+   "id": "g090",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027 – Eligible pupils",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#eligible-pupils-1",
+   "text": "For 2027 to 2028, the service child pupil premium will be based on pupils recorded on roll in the spring 2027 school census who are either: recorded as a service child on any pupil level census since January 2021; in receipt of a War Pension Scheme or Armed Forces and Reserve Forces Compensation Scheme pension from the Ministry of Defence (MoD) as a result of injury, illness or death caused by service; We only expect you to return those pupils currently classed as service children as at census day. We will then use the information in the national pupil database and Ministry of Defence child pension data to determine the actual numbers of pupils eligible for the service child premium. It is not possible to provide a COLLECT report during the live census collection period containing details of the service child ever pupil numbers for a particular school or local authority."
+  },
+  {
+   "id": "g091",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027 – Eligible pupils",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#eligible-pupils-1",
+   "text": "The COLLECT service child report will only include pupils currently reported as a service child on the 2027 spring school census. It will not include: pupils not currently service children, based on the spring 2027 census, who have previously been in receipt of the service child premium; pupils in receipt of a pension from the Ministry of Defence; The adopted from care pupil premium will be paid to those pupils on roll on the spring school census who: were looked after immediately before adoption; left care on a special guardianship order (SGO); left care on a residence order (RO); left care on a child arrangement order (CAO);"
+  },
+  {
+   "id": "g092",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027 – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available-6",
+   "text": "There will be 4 reports available for each local authority: Local authority level funding report for deprivation pupil premium; Local authority level funding report for service child pupil premium; Local authority level funding report for adopted from care pupil premium; Local authority school level funding report for pupil premium (containing a list of all alternative provision providers in the local authority); There are 2 versions of each report available for local authorities to run. This version of the funding report will include data from schools whose return status is ‘approved’ or above. It will reflect the data which we use in your pupil premium allocation. We will only fund based on data which has been approved by local authorities."
+  },
+  {
+   "id": "g093",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027 – Reports available",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#reports-available-6",
+   "text": "This version of the funding report will be identical in format to the funding report run against ‘approved’ data, but will include all loaded data from schools in your local authority. There will also be one report available for each individual school and PRU which will be available as soon as the data has been loaded onto COLLECT. As the data may change at the loaded and submitted stage, do not send queries about discrepancies in the data in your funding report until the returns are at the ‘approved’ stage."
+  },
+  {
+   "id": "g094",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027 – How to use the funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#how-to-use-the-funding-report-1",
+   "text": "You should check and verify these funding reports with local authority finance officers before the spring census database closes. It’s not possible to make amendments to your return after this date."
+  },
+  {
+   "id": "g095",
+   "page": "Complete the school census: Check your data",
+   "section": "Pupil premium funding report guidance - spring 2027 – Queries about the funding report",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#queries-about-the-funding-report-4",
+   "text": "If you have any queries about the use of school census data for school funding, complete a service request form."
+  },
+  {
+   "id": "g096",
+   "page": "Complete the school census: Check your data",
+   "section": "Term-on-term checks",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data#term-on-term-checks",
+   "text": "Term-on-term checks are built into COLLECT and applied to several fields of data to check for substantial increases or decreases between the current collection and the previous collection. Fields checked: headcount of pupils (all terms); % FSM for infant pupils (all terms); % FSM (all terms); % pupils with SEN with an EHC plan (all terms); % pupils with SEN without an EHC plan (all terms); % first language other than English (all terms); % service children (all terms); % ethnicity not obtained (spring only); % boarders (all terms); % overall absence (all terms); % overall absence summer half-term (autumn only); % school lunch taken (all terms); number of suspensions for the same reporting period; number of permanent exclusions for the same reporting period; % pupils with post-looked-after arrangements (PLAA) (all terms); Where COLLECT has raised a query, we need an explanation for the increase or decrease in the notes field. Adding explanation notes for queries explains how to add an explanation and lists acceptable notepad entries for queries."
+  },
+  {
+   "id": "g097",
+   "page": "Complete the school census: Find a school census code",
+   "section": "Codes for sections about your school – School phase",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/find-a-school-census-code#school-phase",
+   "text": "Code | Description. NS | Nursery. PS | Primary. MP | Middle (deemed primary). MS | Middle (deemed secondary). SS | Secondary. AT | All-through. SP | Special. PR | Pupil referral unit (PRU) / alternative provision (AP)."
+  },
+  {
+   "id": "g098",
+   "page": "Complete the school census: Find a school census code",
+   "section": "Codes for sections about your pupils – Pupil sex",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/find-a-school-census-code#gender",
+   "text": "Code | Description. M | Male. F | Female."
+  },
+  {
+   "id": "g099",
+   "page": "Complete the school census: Census dates",
+   "section": "Census dates",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/census-dates",
+   "text": "Find out when the school census will open for each term and what to do in unusual circumstances. Every school in England has a statutory duty to complete the school census each term. If yours is a maintained school or pupil referral unit, contact your local authority to find out its deadlines for submission."
+  },
+  {
+   "id": "g100",
+   "page": "Complete the school census: Census dates",
+   "section": "2025 to 2026 census dates – Summer census",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/census-dates#summer-census",
+   "text": "census date – Thursday 21 May 2026; return date – Wednesday 17 June 2026;"
+  },
+  {
+   "id": "g101",
+   "page": "Complete the school census: Census dates",
+   "section": "2026 to 2027 census dates – Autumn census",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/census-dates#autumn-census",
+   "text": "census date – Thursday 1 October 2026; return date – Wednesday 28 October 2026;"
+  },
+  {
+   "id": "g102",
+   "page": "Complete the school census: Census dates",
+   "section": "2026 to 2027 census dates – Spring census",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/census-dates#spring-census",
+   "text": "census date – Thursday 21 January 2027; return date – Wednesday 10 February 2027;"
+  },
+  {
+   "id": "g103",
+   "page": "Complete the school census: Census dates",
+   "section": "2026 to 2027 census dates – Summer census",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/census-dates#summer-census-1",
+   "text": "census date – Thursday 20 May 2027; return date – Wednesday 16 June 2027;"
+  },
+  {
+   "id": "g104",
+   "page": "Complete the school census: Census dates",
+   "section": "Selected time (spring only) – class information",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/census-dates",
+   "text": "Primary, middle-deemed primary, middle-deemed secondary, secondary and all-through schools need to send us this information. The ‘selected time’ is based on the last digit of a school’s departmental establishment number. You can find your selected time in the class information section."
+  },
+  {
+   "id": "g105",
+   "page": "Complete the school census: Census dates",
+   "section": "Unusual circumstances",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/census-dates",
+   "text": "Where unusual circumstances such as severe weather conditions or religious observances affect census day, schools may find that the numbers of pupils or staff who are not present on that day are abnormally high. In these circumstances, where ‘free school meals taken’ or ‘school lunches taken’ are affected, a day and time when the situation is regarded as normal is to be substituted. You could use the next normal day, an earlier day in census week or the previous Thursday where that reflects the normal situation. Where other days or times are used, schools must record these for audit purposes."
+  },
+  {
+   "id": "g106",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Generate and submit your return",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return",
+   "text": "Information on accessing and using our data collection systems to send us your school census data."
+  },
+  {
+   "id": "g107",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Who can submit",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#who-can-submit",
+   "text": "These types of school are responsible for submitting their own data to the Department for Education (DfE) using COLLECT: academies, including alternative provision academies; free schools, including alternative provision free schools; university technical colleges; studio schools; non-maintained special schools; city technology colleges; Maintained schools, including pupil referral units, either: submit data directly to DfE using COLLECT; make data available to the local authority who will submit on their behalf; If yours is a maintained school or pupil referral unit, contact your local authority to find out their deadlines for submission."
+  },
+  {
+   "id": "g108",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Updating your school management information system (MIS) with current data",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#updating-your-school-management-information-system-mis-with-current-data",
+   "text": "It is essential that all relevant pupil data has been entered and updated in your MIS before the school census return is created."
+  },
+  {
+   "id": "g109",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Generating the census in the management information system",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#generating-the-census-in-the-management-information-system",
+   "text": "You should read this guide alongside the documents provided by your software supplier. Your software supplier is likely to have produced a ‘data entry specification’ listing all the pupil data that you must enter into your system for the records in your school census return to be complete and correct. If you’ve not seen this specification, contact your trust or local authority for advice. If you do not get management information system or ICT support from your trust or local authority, contact your software supplier direct. We provide your software supplier with a file set at the start of the academic year, so that may have a series of ‘data checks’ that are applied within the MIS. This will help you to identify and correct errors in your data before you generate your final return."
+  },
+  {
+   "id": "g110",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Generating the census in the management information system",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#generating-the-census-in-the-management-information-system",
+   "text": "Doing these checks will reduce the number of validation errors in your return and the work you need to do to resolve them within COLLECT. Successfully completing the data checks does not guarantee that all the necessary data is present and that your return is correct. Not having any validation errors or queries does not guarantee a successful return. Make sure that you’ve entered all information required by the data entry specification into your system in full."
+  },
+  {
+   "id": "g111",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Generating the census in the management information system – COLLECT familiarisation",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#collect-familiarisation",
+   "text": "We strongly recommend that you take the chance to load a file output from their MIS into COLLECT during the familiarisation period. This allows you to check: that all the required data is being output correctly from your MIS; whether any validation errors or queries are generated against their data when loaded into COLLECT that need to be resolved before the collection goes live; This will be especially important for any schools completing the school census for the first time. COLLECT familiarisation usually opens 4 weeks before each collection and takes place on the same system as the live collection, which is accessed via DfE sign-in. School census contacts will be notified via email when the familiarisation blade is made available."
+  },
+  {
+   "id": "g112",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "School summary",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#school-summary",
+   "text": "Your software automatically generates a summary of the data in the school census return. The return is too large to be viewed in full, so the school summary will: allow you to check that the data is accurate and complete before sending it to the headteacher; allow the headteacher authorising the return to check it’s accurate and complete before submitting it to the local authority or DfE; allow local authorities to check the return from maintained schools; give schools their only opportunity to check information about persistent absenteeism in their census data before it’s used for funding purposes and published in performance tables;"
+  },
+  {
+   "id": "g113",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "School summary",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#school-summary",
+   "text": "We strongly recommended that you inspect the summary report carefully, paying particular attention to the sections that might show that some individual pupil data was not entered on to the system before generating the return, such as: free school meal eligibility; the number of pupils with special educational needs (SEN); data items marked (used for funding); absence data; Comparing the summary reports to the previous term or year will show any anomalies between the different census collections. It’s vital that you check the accuracy of the data in this summary report. It is the data submitted to us as an accurate record of the situation in your school on census day."
+  },
+  {
+   "id": "g114",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Authorising a return",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#authorising-a-return",
+   "text": "The headteacher is responsible for reviewing and authorising census data before you submit it. This confirms that the data you submit is correct."
+  },
+  {
+   "id": "g115",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Submitting a return",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#submitting-a-return",
+   "text": "The act of submitting the data to the department, directly or through the local authority for maintained schools, automatically confirms the return as authorised by the headteacher. Only submit a school census return, after you’ve checked the data and added any explanatory notes needed. Local authorities and schools can implement further authorisation methods, such as printing and signing the summary report if they want."
+  },
+  {
+   "id": "g116",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Using COLLECT",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#using-collect",
+   "text": "To use COLLECT to submit your school census data, you’ll need to register and log in with DfE sign-in. Contact your school or local authority approver, if: you want to request a DfE sign-in username or password so you can access COLLECT; ‘school census’ is not on the list of collections you can see in COLLECT; If you do not know who your approver is, use the DfE sign-in request form. If you’ve forgotten your password, use DfE sign-in to reset it. You’ll need to click ‘start now’ and then the ‘I’ve forgotten my password’ link. COLLECT guides for school and local authorities are available for assistance with submitting your return to DfE."
+  },
+  {
+   "id": "g117",
+   "page": "Complete the school census: Generate and submit your return",
+   "section": "Help submitting your data",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/generate-and-submit-your-return#help-submitting-your-data",
+   "text": "For queries about submitting your data, contact us using our data collections service request form."
+  },
+  {
+   "id": "g118",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Which schools and pupils to include",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include",
+   "text": "Find out which schools and pupils are in scope for the school census. The school census collects individual school characteristics and pupil records 3 times a year. In England, all of the following schools are required to provide the information collected in this census to the Department for Education (DfE): maintained nursery; primary; middle-deemed primary; middle-deemed secondary; secondary; all-through; special schools (including non-maintained special schools); pupil referral units or alternative provision schools (PRU or AP); academy schools (including free schools, university technical colleges (UTCs) and studio schools); city technology colleges (CTCs);"
+  },
+  {
+   "id": "g119",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "School categories",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#school-categories",
+   "text": "Different categories of schools may need to submit different data items. Your category of school is defined by the school phase you return in the census. The statutory age ranges for each individual school are recorded on get information about schools (GIAS). School phase | Code | Notes. Nursery school | NS | Including those with maintained or direct grant status. Primary | PS | . Middle-deemed primary | MP | . Middle-deemed secondary | MS | . Secondary | SS | . Special | SP | Maintained and non-maintained special schools, including hospital special schools and academy special schools. All-through | AT | Excluding PRU / AP and special schools. All-through schools must accommodate both pupils under the age of 7 and over the age of 14. Pupil referral unit and alternative provision (PRU and AP) | PR | This code is used for pupil referral units, alternative provision academy schools and alternative provision free schools."
+  },
+  {
+   "id": "g120",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Which pupils are in scope",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#which-pupils-are-in-scope",
+   "text": "Individual data will be included in the return for the following pupils. You should ensure that all relevant data is maintained and up-to-date for: all pupils on the register on census day; any additional pupils subject to any type of suspension or permanent exclusion in the previous 2 terms; any additional pupils who attended the school in the previous term for which termly attendance information is required – not applicable to nursery schools; any additional pupils who attended the school in the previous academic year for which learning aims are submitted – autumn census for secondary, all-through and AP schools only; any additional pupils who had an alternative provision (AP) placement within the collection period (since the last census day) – not applicable to nursery schools; any additional pupils awarded a bursary since the start of the academic year – spring and summer census only, and not applicable to nursery, primary and middle schools; any additional pupils who were recorded as in receipt of learner funding and monitoring since the start of the academic year – not applicable to nursery schools;"
+  },
+  {
+   "id": "g121",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Early years",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#early-years",
+   "text": "Schools with funded on-site early years provision make their return via either the school census or the early years census, but not both."
+  },
+  {
+   "id": "g122",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Early years – Registered pupils of a school",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#registered-pupils-of-a-school",
+   "text": "Enter these children on the school census."
+  },
+  {
+   "id": "g123",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Early years – Children who attend a separate Ofsted-registered private, voluntary or independent provider on a school site",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#children-who-attend-a-separate-ofsted-registered-private-voluntary-or-independent-provider-on-a-school-site",
+   "text": "Enter these children on the early years census."
+  },
+  {
+   "id": "g124",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Early years – Children attending provision provided by a local authority maintained school governing body under Section 27 of the Education Act 2002",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#children-attending-provision-provided-by-a-local-authority-maintained-school-governing-body-under-section-27-of-the-education-act-2002httpwwwlegislationgovukukpga200232section27",
+   "text": "Local authority maintained school governor run provision is: set up by a local authority maintained school (not an academy) as a community or charitable service using powers under Section 27 of the Education Act 2002; delivered directly by the school (that is under the auspices of the school’s governing body); where children are not registered pupils of the school; where staff are employed by the school or local authority; Children who are receiving early years provision that is directly run by an academy, on academy premises, must be registered pupils of the academy and recorded on the school census, not the early years census. However, if a child’s free entitlement is split between more than one place, they may appear on the 2 different censuses, depending on where and how the pupil is registered. We expect local authority contacts to cross-check their early years census and school census returns before submission to ensure there are no duplicates."
+  },
+  {
+   "id": "g125",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Ministry of Defence schools",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#ministry-of-defence-schools",
+   "text": "We would like these schools to complete the census, but they do not have to."
+  },
+  {
+   "id": "g126",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Registered independent schools",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#registered-independent-schools",
+   "text": "These schools do not complete the census. They complete the school-level annual school census instead."
+  },
+  {
+   "id": "g127",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "General hospital schools",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#general-hospital-schools",
+   "text": "These schools do not complete the census. They complete the school-level annual school census instead."
+  },
+  {
+   "id": "g128",
+   "page": "Complete the school census: Which schools and pupils to include",
+   "section": "Alternative provision",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/which-schools-and-pupils-to-include#alternative-provision",
+   "text": "Alternative provision should be recorded on the school census if it takes place in: a pupil referral unit; an alternative provision academy; an alternative provision free school; an early years setting (private, voluntary or independent); state-funded schools; Separate requirements and guides are issued for the early years census and alternative provision census."
+  },
+  {
+   "id": "g129",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "School identifiers",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#school-identifiers",
+   "text": "We ask all schools for their: local authority number; departmental establishment number; school name; school phase – find your school phase code; type of school - find your school type code; maximum year group; minimum year group; intake type - find your intake type code; governance - find your governance code; school telephone number;"
+  },
+  {
+   "id": "g130",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "School identifiers – School email address",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#school-email-address",
+   "text": "The email address for official communications must be present and include the character ‘@’. The email address you provide must be for an account that is used on a regular basis and one that the headteacher has access to, such as ‘head@’ or ‘office@’. This would not normally be an email address that identifies a particular individual by name. We may use this email address for future correspondence."
+  },
+  {
+   "id": "g131",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Admission appeals – Primary admission appeals",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#primary-admission-appeals",
+   "text": "Only primary, middle-deemed primary and all-through schools need to send us this information. Collects information about admissions appeals from primary schools (or the primary years of an all-through school). These are required from schools in the spring census, with the phase and governance. Phase | Governance. PS - primary | VA - voluntary aided. MP - middle-deemed primary | FO - foundation. AT - all-through | CA - academy. Primary and middle-deemed primary schools should provide information on all their appeals. All-through schools must provide information on all their admissions appeals that relate to entry into years reception to 6 inclusive. Infant admissions appeals data are also contained within the primary admissions appeals data."
+  },
+  {
+   "id": "g132",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Admission appeals – Infant admission appeals",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#infant-admission-appeals",
+   "text": "Only primary and all-through schools need to send us this information. Collects information about admissions appeals from schools that have infant classes. It is a subset of the primary figure provided. These are required from schools in the spring census, with the phase and governance. Phase | Governance. PS - primary | VA - voluntary aided. AT - all-through | FO - foundation.  | CA - academy. Infant is defined as ‘NC year actual’ equals ‘reception’, ‘1’ and ‘2’ (inclusive). All-through schools must complete this module if they teach one or more of these years. Primary and all-through schools include their admission appeals figures for infants in both the infant and primary admission appeals modules."
+  },
+  {
+   "id": "g133",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Admission appeals – Secondary admission appeals",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#secondary-admission-appeals",
+   "text": "Only middle-deemed secondary, secondary and all-through schools need to send us this information. Collects information about admissions appeals from secondary schools (or the secondary years of an all-through school). These are required from schools in the spring census, with the phase and governance. Phase | Governance. MS - middle-deemed secondary | VA - voluntary aided. SS - secondary | FO - foundation. AT - all-through | CA - academy. Middle-deemed secondary and secondary schools are to provide information on all their appeals. All-through schools must provide information on all their admissions appeals that relate to entry into years 7 upwards. Appeals relating to sixth forms and 14 to 19 schools are included within the secondary admission appeals module. As such, any appeals for year 12 and above are included within this module."
+  },
+  {
+   "id": "g134",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Surname",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#surname",
+   "text": "The pupil’s full legal surname as the school believes it to be (schools are not expected to have verified this from a birth certificate or other legal document)."
+  },
+  {
+   "id": "g135",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Forename",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#forename",
+   "text": "In full - do not use a shortened or familiar version."
+  },
+  {
+   "id": "g136",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Unique pupil number (UPN) (used for funding)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#unique-pupil-number-upn-used-for-funding",
+   "text": "We need this data for both on- and off-roll pupils. The UPN is a 13-character code in the format Annnnnnnnnnnn that identifies each pupil. You should not calculate it manually, as the UPN would either be: generated by your MIS; transferred from another school in a common transfer file (CTF); A UPN in the format of ‘AnnnnnnnnnnnA’ is a temporary UPN that you should only use as an interim measure. For further information, refer to the UPN policy and practice guidance."
+  },
+  {
+   "id": "g137",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Pupil’s former UPN",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#pupils-former-upn",
+   "text": "We need this data for both on- and off-roll pupils. Where a pupil is adopted, a new unique pupil number (UPN) is issued with no link or reference made to their former UPN. You must not add the previous UPN for an adopted pupil in this field. Where a non-adopted pupil has held another UPN while at your school (for example, a temporary UPN was allocated, but replaced by a permanent one), you should add the temporary UPN."
+  },
+  {
+   "id": "g138",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Sex",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#sex",
+   "text": "We (mandatory) require data on sex for all pupils. For census purposes, ‘sex’ is the sex of a person as recognised in law: F - female; M - male;"
+  },
+  {
+   "id": "g139",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Recording FSM eligibility",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#recording-fsm-eligibility",
+   "text": "Keep the original FSM start date if a pupil’s qualified for FSM before the autumn 2026 term and is reconfirmed as eligible under the ‘targeted’ category. If a pupil moves from the targeted to the expanded category, you must close their targeted FSM period and record a new expanded FSM period, with the earliest start date of 1 August 2026. If a pupil qualified for FSM before the autumn 2026 term but is no longer eligible for either category, you must record an end date for their targeted FSM period. For new FSM claims under the expanded criteria, the earliest start date is 1 August 2026."
+  },
+  {
+   "id": "g140",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "Term | Collection period. 2026 autumn school census | started on or before 2026-10-01, where the FSM end date is either not present or between 2026-05-22 and 2026-10-01 (inclusive). 2027 spring school census | started on or before 2027-01-21, where the FSM end date is either not present or between 2026-10-02 and 2027-01-21 (inclusive). 2027 summer school census | started on or before 2027-05-20, where the FSM end date is either not present or between 2027-01-22 and 2027-05-20 (inclusive). Where schools have FSM eligibility flagged for a pupil in their systems, they must ensure their systems include an FSM start date ready for collection in census and transfer in common transfer files. You can return multiple FSM eligibility start and end dates falling within the periods above where applicable. Example | Record."
+  },
+  {
+   "id": "g141",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "Pupil who is not eligible for free meals under either of the targeted or expanded FSM criteria | Nothing is completed for pupils who are not eligible for FSM. The module should be left blank.. Pupil who is eligible under targeted FSM | FSM start date: The school should enter the date when the pupil first became eligible for targeted FSM. (That is when eligibility was first verified after the application for FSM was submitted.) FSM eligibility verification date: The school should enter the date when the eligibility for targeted FSM was last verified on the FSM eligibility checking service. (For the autumn census, any date between 1 June 2026 and 1 October 2026.) An error would appear if the date entered is too old, prompting a recheck for FSM eligibility. If no re-check is made, the pupil will not be considered FSM eligible and will not attract FSM funding."
+  },
+  {
+   "id": "g142",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "FSM end date: This field should not be completed for this pupil. UK country: Enter the applicable UK country. FSM category: Enter targeted FSM (TFSM) code. If this is left blank, an error message will appear, prompting that this information is compulsory.. Pupil who is eligible for targeted FSM (based on the separate NRPF, immigration or pension credit criteria) | FSM start date: The school should enter the date when the pupil first became eligible for FSM. (That is when eligibility was first verified after the application for FSM was submitted.) FSM eligibility verification date: The school should enter the date when the eligibility for targeted FSM was last verified."
+  },
+  {
+   "id": "g143",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "(For the autumn census, any date between 1 June 2026 and 1 October 2026.) Pupils eligible for FSM through these circumstances cannot be verified via the manage eligibility for free school meals service, so schools will need to re-verify eligibility in other ways and keep appropriate records of how they have done that for audit purposes. An error would appear if the date entered is too old, prompting a recheck for FSM eligibility. If no re-check is made, the pupil will not be considered FSM eligible and will not attract FSM funding. FSM end date: This field should not be completed for this pupil. UK country: Enter the applicable UK country. FSM category: Enter the ‘targeted FSM’ code. If this is left blank, an error message will appear, prompting that this information is compulsory.."
+  },
+  {
+   "id": "g144",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "Pupil who becomes eligible for FSM for the first time in academic year 2026 to 2027, under expanded FSM | FSM start date: The school should enter the date when the pupil first became eligible for expanded FSM. (This will be any date from 1 August 2026.) FSM eligibility verification date: The school should enter the date when the eligibility for expanded FSM was last verified on the manage eligibility for free school meals service. (For the autumn census, any date between 1 June 2026 and 1 October 2026.) An error would appear if the date entered is too old, prompting a recheck for FSM eligibility. If no re-check is made, the pupil will not be considered FSM eligible and will not attract FSM funding. FSM end date: This field should not be completed for this pupil. UK country: Enter the applicable UK country. FSM category: Enter expanded FSM (EFSM) code."
+  },
+  {
+   "id": "g145",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "If this is left blank, an error message will appear, prompting that this information is compulsory.. Pupil who was eligible for FSM under the targeted FSM category between the previous and current census – for example, they do not have an open FSM period as at census day | It is rare for schools to be aware of a pupil being eligible for FSM in between census periods, as following the end to the transitional protections, we are only requiring schools to check FSM annually for funding purposes, but it can happen.a. Where a pupil was eligible under targeted FSM between census periods but is not eligible at the time of the census.b."
+  },
+  {
+   "id": "g146",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "Pupil who was eligible for FSM under the expanded FSM category between the previous and current census – for example, they do not have an open FSM period as at census day.(The school does not need to complete the FSM module for this pupil since expanded FSM is only used for the purpose of meal funding, and we only provide meal funding in respect of pupils eligible at the time of the census.)FSM start date: The school should enter the date when the pupil first became eligible for targeted FSM. (That is when eligibility was first verified after the application for FSM was submitted.) FSM eligibility verification date: This field should not be completed for this pupil. The ‘last verified date’ should only be completed in ‘live’ periods of eligibility. FSM end date: The school should enter the date when they found out the pupil was no longer eligible."
+  },
+  {
+   "id": "g147",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "UK country: Enter the applicable UK country. FSM category: Enter targeted FSM (TFSM) code. This will ensure that the pupil is counted towards the FSM6 cohort even though they are no longer eligible for FSM.. Pupil who moved from being eligible under targeted FSM in the previous census to being eligible under expanded FSM at the time of the current census | Schools will need to enter both periods of eligibility, starting with the live period. For the ‘live’ period, schools should record the following: FSM start date: The school should enter the date when the pupil first became eligible for expanded FSM. (That is when the first verification check was carried out, showing that the pupil had moved to expanded FSM."
+  },
+  {
+   "id": "g148",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "This will be any date from 1 August 2026.) FSM eligibility verification date: The school should enter the date when the eligibility for expanded FSM was last verified on the manage eligibility for free school meals service. (In this case, that is likely to be the same date as the start date – any date between 1 June 2026 and 1 October 2026.) An error would appear if the date entered is too old, prompting a recheck for FSM eligibility. If no re-check is made, the pupil will not be considered FSM eligible and will not attract FSM funding. FSM end date: This field should not be completed for this FSM entry. UK country: Enter the applicable UK country. FSM category: Enter expanded FSM (EFSM) code. If this is left blank, an error message will appear, prompting that this information is compulsory."
+  },
+  {
+   "id": "g149",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "For the ‘closed’ period, schools should record the following: FSM start date: The school should enter the date when the pupil first became eligible for targeted FSM. (That is when eligibility was first verified after the application for FSM was submitted.) FSM eligibility verification date: This field should not be completed for this pupil. The ‘last verified date’ should only be completed in ‘live’ periods of eligibility. FSM end date: The school should enter the date when they found out the pupil was no longer eligible for FSM under targeted FSM. UK country: Enter the applicable UK country. FSM category: Enter targeted FSM (TFSM) code. The first entry for this pupil will ensure they are accurately captured as currently eligible for expanded FSM. The second entry will ensure that they are captured as part of the FSM6 cohort by DfE.."
+  },
+  {
+   "id": "g150",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods",
+   "text": "Pupil who was eligible under targeted FSM at last census but is no longer eligible for FSM (under either threshold) | FSM start date: The school should enter the date when the pupil first became eligible for targeted FSM. (That is when eligibility was first verified after the application for FSM was submitted.) FSM eligibility verification date: This field should not be completed for this pupil. The ‘last verified date’ should only be completed in ‘live’ periods of eligibility. FSM end date: The school should enter the date when they found out the pupil was no longer eligible. UK country: Enter the applicable UK country. FSM category: Enter targeted FSM (TFSM) code. Even though this pupil is no longer eligible for FSM, they will still be captured as part of the FSM6 cohort by the DfE.."
+  },
+  {
+   "id": "g151",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Free school meal eligibility (used for funding) – FSM eligibility checking service",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#fsm-eligibility-checking-service",
+   "text": "We are rolling out a new FSM eligibility checking service during the 2025 to 2026 summer term to all local authorities who can run checks on behalf of schools and determine which category of FSM a pupil is eligible for. It is replacing the existing checking system made available by the department. As of the 2026 to 2027 school year, the checking service will be extended to provide a more flexible model for local authorities or schools to make checks, including a model where schools can make checks directly on this system."
+  },
+  {
+   "id": "g152",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Learner funding and monitoring (FAM) – Resit or retaking full or part academic year funding, including final year (code 22)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#resit-or-retaking-full-or-part-academic-year-funding-including-final-year-code-22",
+   "text": "Applicable to secondary, all-through and PRU or AP schools with sixth forms. Where students’ learning has been disrupted by exceptional circumstances outside the control of the student or institution, such as a period of long-term sickness or good educational reasons then the retake delivery hours for individual students may be included in the funded study programme hours. These students must only make up a small percentage of the total 16 to 19 student cohort. You must record all eligible pupils repeating all or part of their year in your school census return. More information about resits is available in the funding guidance for young people."
+  },
+  {
+   "id": "g153",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Pupil enrolment status (used for funding) – Post-16 overseas students",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#post-16-overseas-students",
+   "text": "Students, who are not citizens of the UK, have a right to attend post-16 provision in a state-funded school or 16 to 19 academy, if they reside in the UK. The funding regulations provide full rules that determine which overseas students can be funded. No fee can lawfully be levied from the students or anyone else for the student’s education as a registered pupil at a state-funded school or 16 to 19 academy. For post-16 students, there is a distinction between international or ‘overseas’ and ‘home’ students, which is that: overseas students are not eligible to receive public funding; home students are eligible to receive public funding; Overseas students are those students who do not normally reside in the UK and who have entered the UK to study on a student visa. Such students are not permitted to enter the UK to attend a state-funded school or 16 to 19 academy."
+  },
+  {
+   "id": "g154",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Pupil enrolment status (used for funding) – Post-16 overseas students",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#post-16-overseas-students",
+   "text": "They may enter the country to attend a non-maintained special school, independent school or FE provider which is a licensed sponsor. International students can visit a state-funded school or 16-19 academy as part of a 6-month visit to the UK. They cannot study at the school or academy without breaching their UK entry terms. On census day, these international students are recorded with an enrolment status of ‘G’ (guest - not a pupil at the school) and not included on the school census returns."
+  },
+  {
+   "id": "g155",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Pupil date of entry (used for funding)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#pupil-date-of-entry-used-for-funding",
+   "text": "We need this data for both on- and off-roll pupils. This is the latest date of entry to the current school. Pupils who transfer from nursery to reception in the same school are not given new entry dates. Pupils entering year 12 or above from the same school are not removed from the admissions register and are not given a new entry date. Where a new school replaces an existing school and retains the existing establishment number of the predecessor school, information is returned as if they were a continuing school (they return historic data for the preceding term(s) before conversion). Where this occurs, the date of arrival in school (the entry date) for pupils remains the date at which the pupil joined the original establishment."
+  },
+  {
+   "id": "g156",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Pupil date of entry (used for funding)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#pupil-date-of-entry-used-for-funding",
+   "text": "Where a new school has been formed as a result of a merger and the establishment number from one of the predecessor schools has been retained, then historic attendance, and suspension and permanent exclusion data is only returned for those pupils who attended the predecessor school for which the establishment number has been retained. For example, if the merger was between a junior and an infant school and the newly merged school retains the establishment number of the junior school, then only those pupils who previously attended the junior school are required to return the historical attendance, and suspension and permanent exclusion data from the previous term(s). All the pupils from the predecessor infant school must be provided with a new entry date."
+  },
+  {
+   "id": "g157",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Pupil date of entry (used for funding)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#pupil-date-of-entry-used-for-funding",
+   "text": "Where a new school opens with a new establishment number, all pupils are given a new entry date (the day that they start at the new school) and, consequently, any historical attendance, and suspension and permanent exclusion data from the predecessor school is not returned for the new establishment. In all cases, post-16 data from the predecessor school must be returned to DfE."
+  },
+  {
+   "id": "g158",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Pupil boarder indicator (used for funding)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#pupil-boarder-indicator-used-for-funding",
+   "text": "We need this data for both on- and off-roll pupils. Indicates whether a pupil is a boarder (a pupil who lives at school during the term). The MIS automatically defaults the value of this field to ‘N’ - not a boarder. Find a code to indicate pupils who board."
+  },
+  {
+   "id": "g159",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Alternative provision (AP) placements – Collection period",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-period",
+   "text": "Term | Collection period. Autumn 2026 | All open placements and those that ended between 2026-05-21 and 2026-09-30 (inclusive). Spring 2027 | All open placements and those that ended between 2026-10-01 and 2027-01-20 (inclusive). Summer 2027 | All open placements and those that ended between 2027-01-21 and 2027-05-19 (inclusive)."
+  },
+  {
+   "id": "g160",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Home information – Unique property reference number",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#unique-property-reference-number",
+   "text": "A unique property reference number (UPRN) is a unique integer identifier for every address in Great Britain. The UPRN is a voluntary data item that you may choose to return alongside the full address (in either BS7666 or address-line structure). We do not expect schools to collect or look up the UPRN. Instead, this will be automatically populated within your school system when entering addresses if the OS AddressBase database is used as a reference. BS7666 format: SAON the secondary addressable object name (SAON), refers to the flat, apartment name, number or other sub-division of a dwelling. BS7666 format: PAON the primary addressable object name (PAON), refers to the dwelling name or number. BS7666 format: street refers to the street name or description. Validation will result in a query where there is a dwelling name or number but no street."
+  },
+  {
+   "id": "g161",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Home information – Unique property reference number",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#unique-property-reference-number",
+   "text": "If the address legitimately has no street, the query is ignored. BS7666 format: locality refers to a neighbourhood, suburb, district, village, estate, settlement or parish that may form part of a town, or stands in its own right within the context of an administrative area. Where an industrial estate contains streets, it is defined as a locality in its own right. BS7666 format: town refers to: a city or town that is not an administrative area; a suburb of an administrative area that does not form part of another town; a London district; BS7666 format: administrative area refers to a geographical area that may be the highest-level local administrative area – for example: a county; a unitary authority; BS7666 format: post town is assigned by the Post Office based on the area sorting office."
+  },
+  {
+   "id": "g162",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Breakfast club attendance",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#breakfast-club-attendance",
+   "text": "From the autumn 2026 term onwards, schools participating in the government’s free breakfast club programme and receiving funding in exchange for meeting the minimum requirements of the programme (as set out at Free breakfast clubs: guidance for schools and trusts must record attendance at free breakfast clubs for the following pupils in their systems daily: pupils aged 4 to 10 years old as at 31 August (DOB between 2021-09-01 and 2016-08-31 inclusive) in Year Groups R to 6 or; pupils aged 4 to 10 not following the national curriculum (NCYearActual equals ‘X’ AND pupil born between 2021-09-01 and 2016-08-31 inclusive); From the spring 2027 school census onwards, we will collect this attendance data for pupils who were on roll during the specified collection period. This includes pupils who may have left the school before census day."
+  },
+  {
+   "id": "g163",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Breakfast club attendance",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#breakfast-club-attendance",
+   "text": "The period covered by the termly breakfast club module is from the start of the autumn term (from 1 August) up to, and including, the Sunday before the usual late spring bank holiday. Collection | Dates. Spring 2027 | Autumn term 2026 to 2027 data is collected from 2026-08-01 to 2026-12-31. Summer 2027 | Spring term 2026 to 2027 data is collected from 2027-01-01 to Easter Sunday 2027-03-28. Please note: Attendance at breakfast clubs operating outside of the government’s free breakfast club programme (e.g., parent paid breakfast clubs or clubs funded through other organisations) should NOT be recorded. Through the Children’s Wellbeing and Schools Bill, all state-funded schools with primary-aged pupils will be required to offer a free breakfast club. The programme is currently being rolled out to schools in scope of the duty."
+  },
+  {
+   "id": "g164",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Breakfast club attendance",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#breakfast-club-attendance",
+   "text": "Schools not participating in the programme – either because they are not yet eligible or have only secondary pupils on roll – should NOT record breakfast club attendance data. Schools must keep the breakfast club attendance register electronically and use the national breakfast club attendance codes. This records the number of sessions possible for the attendance period (term or half-term). There is 1 session for each school day."
+  },
+  {
+   "id": "g165",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Breakfast club attendance",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#breakfast-club-attendance",
+   "text": "All pupils attending a school participating in the government’s free breakfast club programme aged 4 to 10 (as at 31 August) in Reception to Year 6 at the previous 31 August or pupils aged 4 to 10 not following the national curriculum (NCYearActual equals ‘X’ who was on the school roll for at least one session during the specified attendance period (term or half-term) should have an entry greater than zero for the number of possible breakfast club sessions (N00855) Breakfast club attendance reason data is required from the previous term (see collection schedule Annex C): return one or more attendance codes entries (N00840) against each pupil along with the number of breakfast clubs sessions Breakfast club attendance codes returned for the census are contained in code set CS135 of the CBDS. These are: | Breakfast club attendance codes."
+  },
+  {
+   "id": "g166",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Breakfast club attendance",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#breakfast-club-attendance",
+   "text": "FBC0 | The pupil has NOT attended free breakfast club.. FBC1 | The pupil has attended the free breakfast club before the start of the compulsory school day.. FBC2 | Unable to attend the free breakfast club due to staff shortages – Fully Closed. FBC3 | Unable to attend the free breakfast club due to unsuitable space or premises – Fully Closed. FBC4 | Unable to attend the free breakfast club due to other reasons – Fully Closed. FBC5 | Unable to attend the free breakfast club due to staff shortages – Partial Closure. FBC6 | Unable to attend the free breakfast club due to unsuitable space or premises – Partial Closure. FBC7 | Unable to attend the free breakfast club due to other reasons – Partial Closure. Note: the default position is FBC0; where any of the codes FBC 2-4 apply then the MI system should be set up to automatically apply to all pupils in Reception to Year 6;"
+  },
+  {
+   "id": "g167",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Breakfast club attendance",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#breakfast-club-attendance",
+   "text": "where any of the codes FBC 5-7 apply then the MI system should be set up to automatically apply to all pupils in Reception to Year 6 who do not have code FBC0 or FBC1;"
+  },
+  {
+   "id": "g168",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#termly-attendance",
+   "text": "Primary, middle-deemed primary, middle-deemed secondary, secondary, all-through, special and PRU or AP schools need to send us this information. The termly report by all schools on attendance – excluding nursery schools, which are not required to submit any attendance data via the school census, even where they have pupils aged 4 or 5. Information on a pupil’s attendance during the term preceding the census is collected termly. This may include information about pupils who left the school prior to census day. Information for each census should be included about pupils who: for the autumn 2026 census – aged 4 to 15 as at 2025-08-31; for the spring 2027 and summer 2027 censuses – aged 4 to 15 as at 2026-08-31 (where their date of birth falls between 2010-09-01 and 2022-08-31); on the school roll for at least one session during the specified term; Attendance data is only required for non-boarder pupils (where pupil boarder indicator is equal to ‘N’)."
+  },
+  {
+   "id": "g169",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Collection periods",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#collection-periods-2",
+   "text": "The period covered by the termly attendance module is from the start of the autumn term (from 1 August) up to, and including, the Sunday before the usual late spring bank holiday. Collection | Dates. Autumn 2026 | Summer term 2025 to 2026 data is collected from Easter Monday 2026-04-06 to the Sunday 2026-05-24 before the usual late spring bank holiday. Autumn 2026 | Summer second half-term data is collected from the usual late spring bank holiday Monday 2026-05-25 to 2026-07-31. Spring 2027 | Autumn term 2026 to 2027 data is collected from 2026-08-01 to 2026-12-31. Summer 2027 | Spring term 2026 to 2027 data is collected from 2027-01-01 to Easter Sunday 2027-03-28. Schools must keep the attendance register electronically and use the national attendance and absence codes."
+  },
+  {
+   "id": "g170",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Dual-registered pupils",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#dual-registered-pupils",
+   "text": "To avoid the double counting of attendance and absence for pupils who are registered at more than one school (referred to as ‘dual-registered’), each school will: record the attendance and absence for the sessions the pupil is required to attend at their school; use code ‘D’ (dual-registered at another school) to record all the sessions that the pupil is due to attend at the other school; Attendance code ‘D’ is collected in the school census, but it is not counted as part of possible sessions. The number of ‘sessions possible’ for a dual-registered pupil against the main school should exclude those when the pupil is due to attend the subsidiary school, and vice versa."
+  },
+  {
+   "id": "g171",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Code Q: Unable to attend the school because of a lack of access arrangements",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#code-q-unable-to-attend-the-school-because-of-a-lack-of-access-arrangements",
+   "text": "Code Q is only used where a pupil is absent because the: local authority has a legal duty to arrange home to school travel for the pupil and they has not done so; pupil has no choice but to attend a school that does not qualify for such travel arrangements and it is more than walking distance from where they live; These circumstances are set out in law but, in summary, are where either the: local authority has a duty to arrange the pupil’s home to school travel and has not done so; pupil is registered at a private school that is beyond walking distance from their home and the local authority has not arranged boarding for them or enabled them to go to a state school nearer to their home; pupil lives in Wales and a Welsh local authority has a duty to provide home to school travel and has not done so; Attendance code ‘Q’ is collected in the school census, but it is not counted as part of possible sessions."
+  },
+  {
+   "id": "g172",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Pupils unable to attend school due to exceptional circumstances – code ‘Y1-Y7’",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#pupils-unable-to-attend-school-due-to-exceptional-circumstances--code-y1-y7",
+   "text": "Attendance codes Y1 to Y7 are collected in the school census, but are not counted as part of possible sessions. This table explains the new ‘Y’ code. Code | Description. Y1 | Unable to attend due to transport normally provided not being available. This code is used to record session where the pupil is absent because transport to and from the school that is normally provided for the pupil by the school or local authority is not available.. Y2 | Unable to attend due to widespread disruption to travel. This code is used to record sessions where the pupil is absent because a local, national or international emergency has cause widespread disruption to travel.. Y3 | Unable to attend due to part of the school premises being closed."
+  },
+  {
+   "id": "g173",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Pupils unable to attend school due to exceptional circumstances – code ‘Y1-Y7’",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#pupils-unable-to-attend-school-due-to-exceptional-circumstances--code-y1-y7",
+   "text": "This code is used to record sessions where the pupil is absent because part of the school premises is unavoidably out of use and the pupil cannot practicably be accommodated in parts of the premises that remain in use.. Y4 | Unable to attend due to the whole school premises being closed. This code is used where a school was planned to be open for a session, but the school closed unexpectedly.. Y5 | Unable to attend as pupil is in criminal justice detention.. Y6 | Unable to attend in accordance with public health guidance or law. This code is used to record sessions where the pupil is absent because their travel or attendance at school would be contrary to any guidance from the Department of Health and Social Care or prohibited in any legislation relating to the incident or transmission or infection or disease.. Y7 | Unable to attend because of any other unavoidable cause."
+  },
+  {
+   "id": "g174",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Pupils unable to attend school due to exceptional circumstances – code ‘Y1-Y7’",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#pupils-unable-to-attend-school-due-to-exceptional-circumstances--code-y1-y7",
+   "text": "This code is used to record sessions where the pupil is absent because something in the nature of an emergency not covered by other ‘unable to attend’ codes has prevented them from attending.."
+  },
+  {
+   "id": "g175",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Sessions possible",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#sessions-possible",
+   "text": "This records the number of sessions possible for the attendance period (term or half-term). There are 2 sessions for each school day (morning and afternoon). Every pupil aged 4 to 15 (excluding boarders) at the previous 31 August who was on the school roll for at least one session during the specified attendance period (term or half-term) should have an entry for the number of possible sessions. Zero sessions possible are recorded where a dual-registered pupil has all their previous attendance (term or half-term) for which attendance data is collected at the other school at which they are registered. For example, where a dual-registered pupil has all the attendance at his or her subsidiary registration, the main registration would have zero sessions possible recorded for that period in the census."
+  },
+  {
+   "id": "g176",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Sessions possible",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#sessions-possible",
+   "text": "For pupils aged 4 years, the recorded number of sessions possible are those they are expected to attend and will vary from pupil to pupil and from school to school. Attendance code ‘X’ (non-compulsory school age absence - not counted in possible attendances) is used for sessions when a 4-year-old is not expected to attend, such as those attending part-time. Schools are still required to record the absence reasons, but absences recorded for 4-year-olds will not be treated as ‘authorised’ or ‘unauthorised’ and instead will be reported and published as overall absence. Find a pupil attendance code."
+  },
+  {
+   "id": "g177",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Number of sessions",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#sessions-missed",
+   "text": "The number of sessions for each specified attendance or absence reason. Schools that use electronic registration that is not integrated with their main MIS will manually calculate the number of sessions and add them to their census return."
+  },
+  {
+   "id": "g178",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Summer half-term",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#summer-half-term",
+   "text": "Study leave should be used sparingly and only granted to year 11 pupils during public examinations. As study leave is unsupervised, schools must record it as an authorised absence. Study leave is not applicable once examinations have concluded. The official school leaving date is the last Friday in June of the school year in which a child reaches age 16. This means that year 11 pupils must remain on the school roll and you must record their attendance to this date. Where pupils were born on or after 2007-09-01, they must remain in some form of education or training until their 18th birthday. Attendance data for the second half of the summer term in respect of pupils aged 15 are not published in any national statistics."
+  },
+  {
+   "id": "g179",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Termly attendance – Publication of school absence data",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#publication-of-school-absence-data",
+   "text": "It is essential that schools ensure that absence data is returned correctly in the school census, as we publish this data. Absence data are collected termly at pupil level through the school census and published at national and local authority level through the school absence national statistics releases. The underlying absence data, at a school level, is published alongside the absence national statistics. We do not publish the absence data collected for the sixth half-term (second half of the summer term) for 15-year-olds (year 11 pupils). This data does not feature as part of the standard measures of attendance statistics. Information on how pupil absence statistics are produced is available in the methodology publication."
+  },
+  {
+   "id": "g180",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Post-16 student data (used for funding) – Maths and English GCSE prior attainment (used for funding)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#maths-and-english-gcse-prior-attainment-used-for-funding",
+   "text": "We need this data for both on- and off-roll students. The highest GCSE prior attainment (grade achieved) for each student is recorded for maths and English. The grade is used to determine whether a student is required to undertake maths and/or English GCSE, functional skills or another approved stepping stone qualification in order to meet the maths and English condition of funding. It is also used in the calculation of the level 3 programme maths and English payment. Find a maths and English prior attainment code."
+  },
+  {
+   "id": "g181",
+   "page": "Complete the school census: Data items 2026 to 2027",
+   "section": "Post-16 student data (used for funding) – Maths and English language GCSE prior attainment at end of year 11 (used for funding)",
+   "url": "https://www.gov.uk/guidance/complete-the-school-census/data-items-2026-to-2027#maths-and-english-language-gcse-prior-attainment-at-end-of-year-11-used-for-funding",
+   "text": "We need this data for both on- and off-roll students. These fields record whether a student has achieved maths and English language GCSEs at grades ‘9’ to ‘4’, ‘A*’ to ‘C’ by the end of year 11. This is used to determine whether a student is eligible for block 2 disadvantage funding. Find a maths and English GCSE prior attainment year 11 code. More information on disadvantage block 2 funding is available in the funding rates and formula guidance."
+  },
+  {
+   "id": "upn00",
+   "page": "UPNs: guide for schools and local authorities (version 1.2)",
+   "section": "Annex A – The national UPN formula",
+   "url": "https://assets.publishing.service.gov.uk/media/5cfa739a40f0b663fd865a6a/UPN_Guide_1.2.pdf",
+   "text": "Annex A - The national UPN formula The UPN is comprised of 13 characters that are: • a single check letter (see below for calculation) • the local authority code (3 digits) • the departmental establishment number of the school allocating the UPN (4 digits) • the year of allocation (2 digits – the year in which the academic year of allocation begins) • a school allocated serial number (3 digits) The combination of these characters is a simple means of guaranteeing uniqueness as no two schools can allocate the same UPN to two different pupils. Please note that a UPN is unique to the pupil to whom it is allocated. A UPN must never be re-issued to another pupil. Once a pupil’s school career is complete, their UPN must be archived as part of their school record."
+  },
+  {
+   "id": "upn01",
+   "page": "UPNs: guide for schools and local authorities (version 1.2)",
+   "section": "Annex A – The national UPN formula",
+   "url": "https://assets.publishing.service.gov.uk/media/5cfa739a40f0b663fd865a6a/UPN_Guide_1.2.pdf",
+   "text": "The table below provides an explanation of how the formula is applied to calculate the check letter and worked example: UPN calculation Character number 1 2 3 4 5 6 7 8 9 10 11 12 13 UPN Check Local Departmental Year of Serial component letter authority establishment allocation number This letter, number number a 2-digit A 3-digit calculated A 3-digit A 4-digit number, number, using number, using the number, unique to each the last 2 unique to digits at unique to school within a local numbers of the each UPN characters each local authority, allocated academic year allocated 2-13 authority, by the department in which the by a school confirms allocated UPN is in any the UPNs by the allocated."
+  },
+  {
+   "id": "upn02",
+   "page": "UPNs: guide for schools and local authorities (version 1.2)",
+   "section": "Annex A – The national UPN formula",
+   "url": "https://assets.publishing.service.gov.uk/media/5cfa739a40f0b663fd865a6a/UPN_Guide_1.2.pdf",
+   "text": "given year validity department Please note: this number must only be the year in which the academic year begins and not the year in which it concludes UPN (example) H 8 0 1 2 0 0 0 0 1 0 0 1 Step 1: Using the example above, disregard the check letter (character 1) and work across the table multiplying each digit of the UPN (left to right) by its character number starting with character 2 as follows: Step 1 Character number Value Multiply by character number Result 2 8 2 16 3 0 3 0 4 1 4 4 5 2 5 10 6 0 6 0 7 0 7 0 8 0 8 0 9 0 9 0 10 1 10 10 11 0 11 0 12 0 12 0 13 1 13 13 Add together the result for each character, 2 to 13. Thus; 16 + 0 + 4 + 10 + 0 + 0 + 0 + 0 + 10 + 0 + 0 + 13 = 53 Take the sum total and divide it by 23."
+  }
+ ]
+}

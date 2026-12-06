@@ -1,0 +1,5 @@
+Term,ReferenceDate,SchoolName,Phase,UPN,FormerUPN,Surname,Forename,Sex,DOB,EntryDate
+AUT,2026-10-01,Demo Primary School (synthetic),PS,D001000026001,,Pupil 001,Demo,M,2018-01-11,2025-09-03
+AUT,2026-10-01,Demo Primary School (synthetic),PS,Q00100002602A,R001000026009,Pupil 002,Demo,F,2018-02-12,2025-09-03
+AUT,2026-10-01,Demo Primary School (synthetic),PS,G001000026003,,Pupil 003,Demo,M,2018-03-13,2025-09-03
+AUT,2026-10-01,Demo Primary School (synthetic),PS,W001000026004,,Pupil 004,Demo,F,2018-04-14,2025-09-03

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>CensusChecker.Rag</RootNamespace>
+    <Description>Fail-closed retrieval and quoting over DfE guidance snapshots and the official rule wording. Adapted from the Ask the Archive engine. No live model calls.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CensusChecker.Core\CensusChecker.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,2 @@
+- fires.csv: Row 3 UPN has the wrong check letter.
+- passes.csv: Row 3 uses a temporary UPN ending in a letter and a valid former UPN.

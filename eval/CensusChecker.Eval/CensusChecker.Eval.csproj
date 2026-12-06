@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>CensusChecker.Eval</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CensusChecker.Core\CensusChecker.Core.csproj" />
+    <ProjectReference Include="..\..\src\CensusChecker.Rag\CensusChecker.Rag.csproj" />
+  </ItemGroup>
+  <Import Project="..\..\data\Data.targets" />
+</Project>

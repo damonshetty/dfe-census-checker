@@ -1,0 +1,2 @@
+- fires.csv: Row 3 sex code U is not M or F.
+- passes.csv: Sex codes are M or F.

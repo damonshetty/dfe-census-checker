@@ -1,0 +1,2 @@
+- fires.csv: School name blank.
+- passes.csv: School name present.

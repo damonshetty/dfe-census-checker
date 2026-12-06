@@ -1,0 +1,2 @@
+- fires.csv: Row 3 entry date is after the autumn reference date 2026-10-01.
+- passes.csv: Row 3 entry date equals the reference date, which is allowed.

@@ -1,0 +1,2 @@
+- fires.csv: Autumn term with reference date 2026-10-08 (should be 2026-10-01).
+- passes.csv: Spring term with reference date 2027-01-14.

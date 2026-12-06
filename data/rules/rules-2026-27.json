@@ -1,0 +1,217 @@
+{
+  "rulesVersion": "2026-27",
+  "sourceVersion": "v1.3",
+  "checkedOn": "2026-12-06",
+  "rules": [
+    {
+      "ruleId": "100",
+      "level": "school",
+      "severity": "error",
+      "officialCheck": "<ReferenceDate> must be present and must be: \n2026-10-01 where <Term> equals  'AUT' \n2027-01-14 where <Term> equals 'SPR' \n2027-05-20 where <Term> equals 'SUM'",
+      "officialMessage": "Reference date must be present and valid for the term",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "School level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "110",
+      "level": "school",
+      "severity": "error",
+      "officialCheck": "<SchoolName> must be present",
+      "officialMessage": "School name missing",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "School level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "120",
+      "level": "school",
+      "severity": "error",
+      "officialCheck": "<Phase> must be present and with a value of:\n'NS' (Nursery)\n'PS' (Primary) \n'MP' (Middle Deemed Primary)\n'MS'  (Middle Deemed Secondary)\n'SS' (Secondary)\n'SP' (Special)\n'AT' (All-Through)\n'PR' (Pupil Referral Unit / Alternative Provision)",
+      "officialMessage": "Phase is missing or invalid",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "School level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1500",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "<UPN> (Unique Pupil Number) must be present",
+      "officialMessage": "UPN missing",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1510",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "Where either <UPN> OR <FormerUPN> is present, it must contain the correct check letter\nTo calculate the check letter:\n1. Multiply the individual digits by their weights as follows: digit 2 by weight 2; digit 3 by weight 3; digit 4 by weight 4; digit 5 by weight 5; digit 6 by weight 6; digit 7 by weight 7; digit 8 by weight 8; digit 9 by weight 9; digit 10 by weight 10; digit 11 by weight 11; digit 12 by weight 12; digit 13 by weight\n2. Sum the individual results, divide the total by 23, and take the remainder.\n3. Calculate the check letter from the result as follows:\nzero equals A; 1 equals B; 2 equals C; 3 equals D; 4 equals E; 5 equals F;  \n6 equals G; 7 equals H; 8 equals J; 9 equals K; 10 equals L; 11 equals M; \n12 equals N; 13equals P; 14 equals Q; 15 equals R; 16 equals T; 17 equals U; \n18 equals V; 19 equals W; 20 equals X; 21 equals Y; 22 equals Z.\nFor calculating the check letter (see above) any alphabetical character at digit 13 is accorded the same numerical value as listed in paragraph 3 above, that is A equals zero, B equals 1, C equals 2 etcetera",
+      "officialMessage": "UPN invalid (wrong check letter at character 1)\nOR\nFormer UPN invalid (wrong check letter at character 1)",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1520",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "Each pupil <UPN> must be unique across all pupils (including both Pupils On Roll and Pupils No Longer on Roll) in the extract",
+      "officialMessage": "More than one pupil record with the same UPN",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1530",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "If either <UPN> OR <FormerUPN> is present Characters 2-4 of <UPN> OR <FormerUPN>  must be a valid post April 1999 LA code or a recognised \"pseudo LA\" code (001-005, 201-213, 301-320, 330-336, 340-344, 350-359, 370-373, 380-384, 390-394, 420, 660-681, 701-708, 800-803, 805-808, 810-813, 815-816, 820-823, 825-826, 830-831, 835-841, 845-846, 850-852, 855-857, 860-861, 865-896, 908-909, 916, 919, 921, 925-926, 928-929, 931, 933, 935-938, 940-943)",
+      "officialMessage": "UPN invalid (characters 2-4 not a recognised LA code)\nOR\nFormer UPN invalid (characters 2-4 not a recognised LA code)",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1540",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "If either <UPN> OR <FormerUPN> is present characters 5-12 of <UPN> OR <FormerUPN> must be numeric",
+      "officialMessage": "UPN invalid (characters 5-12 not all numeric)\nOR\nFormer UPN invalid (characters 5-12 not all numeric)",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1550",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "If either <UPN> OR <FormerUPN> is present character 13 of <UPN> OR <FormerUPN> must be numeric or A-Z omitting I, O and S",
+      "officialMessage": "UPN invalid (character 13 not a recognised value or is missing)\nOR\nFormer UPN invalid (character 13 not a recognised value or is missing)",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1580",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "<Surname> must be present",
+      "officialMessage": "Pupil with surname missing",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1590",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "<Forename> must be present",
+      "officialMessage": "Pupil with forename missing",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1610",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "<Sex> must be present and a valid value",
+      "officialMessage": "Pupil's Sex is missing or invalid",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1620Q",
+      "level": "pupil",
+      "severity": "query",
+      "officialCheck": "There should be no two or more pupils (that is: including both PupilOnRoll and PupilNoLongerOnRoll) with the same <Surname>, <Forename>, <Sex> and <DOB>",
+      "officialMessage": "Please check: duplicate pupil records with the same Surname, Forename, Sex and Date of birth",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1880",
+      "level": "pupil",
+      "severity": "error",
+      "officialCheck": "Autumn census:\n<EntryDate> must be present and before or equal to <ReferenceDate> of 2026-10-01\n\nSpring census:\n<EntryDate> must be present and before or equal to <ReferenceDate> of 2027-01-21\n\nSummer census:\n<EntryDate> must be present and before or equal to <ReferenceDate> of 2027-05-20",
+      "officialMessage": "Pupil's entry date to school missing or after census date",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "ruleId": "1890Q",
+      "level": "pupil",
+      "severity": "query",
+      "officialCheck": "Number of <PupilOnRoll> nodes with <EntryDate> between 2026-08-01 and 2026-12-31 divided by total number of <PupilOnRoll> nodes should not be greater than 40%",
+      "officialMessage": "Please check: Percentage of new admissions in autumn term in school seems high (greater than 40%)",
+      "source": {
+        "document": "School census 2026 to 2027: validation rules v1.3",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx",
+        "sheet": "Pupil level"
+      },
+      "guidanceUrl": "https://www.gov.uk/guidance/complete-the-school-census/check-your-data",
+      "checkedOn": "2026-12-06"
+    }
+  ]
+}

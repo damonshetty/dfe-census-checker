@@ -1,0 +1,2 @@
+- fires.csv: Row 3 has no UPN.
+- passes.csv: Every pupil has a UPN.

@@ -1,0 +1,196 @@
+{
+  "rulesVersion": "2026-27",
+  "sourceVersion": "v1.3",
+  "notes": "Check bindings for each official rule. Every parameter is copied from the rule's officialCheck text in rules-2026-27.json unless paramsSource says otherwise. Severity and wording always come from rules-2026-27.json.",
+  "bindings": [
+    {
+      "ruleId": "100",
+      "check": "referenceDateForTerm",
+      "scope": "school",
+      "field": "ReferenceDate",
+      "params": {
+        "termField": "Term",
+        "dates": {
+          "AUT": "2026-10-01",
+          "SPR": "2027-01-14",
+          "SUM": "2027-05-20"
+        }
+      }
+    },
+    {
+      "ruleId": "110",
+      "check": "required",
+      "scope": "school",
+      "field": "SchoolName"
+    },
+    {
+      "ruleId": "120",
+      "check": "allowedValues",
+      "scope": "school",
+      "field": "Phase",
+      "params": {
+        "values": [
+          "NS",
+          "PS",
+          "MP",
+          "MS",
+          "SS",
+          "SP",
+          "AT",
+          "PR"
+        ]
+      }
+    },
+    {
+      "ruleId": "1500",
+      "check": "required",
+      "scope": "pupil",
+      "field": "UPN"
+    },
+    {
+      "ruleId": "1510",
+      "check": "upnCheckLetter",
+      "scope": "pupil",
+      "field": "UPN",
+      "params": {
+        "fields": [
+          "UPN",
+          "FormerUPN"
+        ],
+        "letters": "ABCDEFGHJKLMNPQRTUVWXYZ",
+        "weights": "character number (digit 2 weight 2 ... digit 13 weight 13)"
+      },
+      "paramsSource": {
+        "note": "The spreadsheet text is cut off at 'digit 13 by weight'. The weight for character 13 (13) is taken from the UPN guide, Annex A, which multiplies each digit by its character number.",
+        "url": "https://assets.publishing.service.gov.uk/media/5cfa739a40f0b663fd865a6a/UPN_Guide_1.2.pdf"
+      }
+    },
+    {
+      "ruleId": "1520",
+      "check": "unique",
+      "scope": "pupil",
+      "field": "UPN"
+    },
+    {
+      "ruleId": "1530",
+      "check": "upnLaCode",
+      "scope": "pupil",
+      "field": "UPN",
+      "params": {
+        "fields": [
+          "UPN",
+          "FormerUPN"
+        ],
+        "laCodes": "001-005, 201-213, 301-320, 330-336, 340-344, 350-359, 370-373, 380-384, 390-394, 420, 660-681, 701-708, 800-803, 805-808, 810-813, 815-816, 820-823, 825-826, 830-831, 835-841, 845-846, 850-852, 855-857, 860-861, 865-896, 908-909, 916, 919, 921, 925-926, 928-929, 931, 933, 935-938, 940-943"
+      }
+    },
+    {
+      "ruleId": "1540",
+      "check": "upnCharsNumeric",
+      "scope": "pupil",
+      "field": "UPN",
+      "params": {
+        "fields": [
+          "UPN",
+          "FormerUPN"
+        ],
+        "from": 5,
+        "to": 12
+      }
+    },
+    {
+      "ruleId": "1550",
+      "check": "upnChar13",
+      "scope": "pupil",
+      "field": "UPN",
+      "params": {
+        "fields": [
+          "UPN",
+          "FormerUPN"
+        ],
+        "omit": [
+          "I",
+          "O",
+          "S"
+        ]
+      }
+    },
+    {
+      "ruleId": "1580",
+      "check": "required",
+      "scope": "pupil",
+      "field": "Surname"
+    },
+    {
+      "ruleId": "1590",
+      "check": "required",
+      "scope": "pupil",
+      "field": "Forename"
+    },
+    {
+      "ruleId": "1610",
+      "check": "allowedValues",
+      "scope": "pupil",
+      "field": "Sex",
+      "params": {
+        "values": [
+          "M",
+          "F"
+        ]
+      },
+      "paramsSource": {
+        "note": "The rule says 'a valid value'. Valid codes (M Male, F Female) are from the 'Pupil sex' table on Find a school census code.",
+        "url": "https://www.gov.uk/guidance/complete-the-school-census/find-a-school-census-code"
+      }
+    },
+    {
+      "ruleId": "1620Q",
+      "check": "duplicateComposite",
+      "scope": "pupil",
+      "field": "Surname",
+      "params": {
+        "fields": [
+          "Surname",
+          "Forename",
+          "Sex",
+          "DOB"
+        ]
+      }
+    },
+    {
+      "ruleId": "1880",
+      "check": "entryDateNotAfter",
+      "scope": "pupil",
+      "field": "EntryDate",
+      "params": {
+        "termField": "Term",
+        "dates": {
+          "AUT": "2026-10-01",
+          "SPR": "2027-01-21",
+          "SUM": "2027-05-20"
+        }
+      }
+    },
+    {
+      "ruleId": "1890Q",
+      "check": "proportionInDateRange",
+      "scope": "file",
+      "field": "EntryDate",
+      "params": {
+        "from": "2026-08-01",
+        "to": "2026-12-31",
+        "maxRatio": 0.4,
+        "terms": [
+          "SPR"
+        ],
+        "excludePhases": [
+          "PR"
+        ]
+      },
+      "paramsSource": {
+        "note": "Applicability is from the rule's census columns in the v1.3 spreadsheet: Autumn 0, Spring 1, Summer 0, PRU 0, pupil roll status 'On'.",
+        "url": "https://assets.publishing.service.gov.uk/media/6ac3bd161ef3e896de97939b/2026-2027_School_Census_Validations_v1.3.xlsx"
+      }
+    }
+  ]
+}

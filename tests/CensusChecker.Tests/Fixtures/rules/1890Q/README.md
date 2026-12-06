@@ -1,0 +1,2 @@
+- fires.csv: Spring census, 3 of 4 pupils (75%) entered between 2026-08-01 and 2026-12-31.
+- passes.csv: Spring census, 1 of 4 pupils (25%) entered in that window.

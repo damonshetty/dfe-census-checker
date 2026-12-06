@@ -1,0 +1,20 @@
+{
+  "notes": "Which GOV.UK guidance sections (by exact section heading in data/guidance/corpus.json) explain each rule. This only chooses where to quote from; it adds no rule detail.",
+  "links": {
+    "100": ["2026 to 2027 census dates – Autumn census", "2026 to 2027 census dates – Spring census", "2026 to 2027 census dates – Summer census"],
+    "110": ["School identifiers"],
+    "120": ["Codes for sections about your school – School phase"],
+    "1500": ["Unique pupil number (UPN) (used for funding)"],
+    "1510": ["Annex A – The national UPN formula", "Unique pupil number (UPN) (used for funding)"],
+    "1520": ["Duplicate report: same UPN", "Unique pupil number (UPN) (used for funding)"],
+    "1530": ["Annex A – The national UPN formula", "Unique pupil number (UPN) (used for funding)"],
+    "1540": ["Unique pupil number (UPN) (used for funding)", "Annex A – The national UPN formula"],
+    "1550": ["Unique pupil number (UPN) (used for funding)", "Annex A – The national UPN formula"],
+    "1580": ["Surname"],
+    "1590": ["Forename"],
+    "1610": ["Sex", "Codes for sections about your pupils – Pupil sex"],
+    "1620Q": ["Duplicate report: same person different UPN"],
+    "1880": ["Pupil date of entry (used for funding)"],
+    "1890Q": ["Pupil date of entry (used for funding)"]
+  }
+}

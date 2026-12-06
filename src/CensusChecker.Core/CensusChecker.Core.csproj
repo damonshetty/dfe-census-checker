@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>CensusChecker.Core</RootNamespace>
+    <Description>Rules-as-data school census CSV validator. In memory only; never logs row contents.</Description>
+  </PropertyGroup>
+</Project>

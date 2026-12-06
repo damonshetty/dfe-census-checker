@@ -1,0 +1,7 @@
+<Project>
+  <!-- Copies rules and guidance snapshots next to the built app so it runs anywhere, including Azure. -->
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)rules\*.json" Link="data\rules\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)guidance\*.json" Link="data\guidance\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

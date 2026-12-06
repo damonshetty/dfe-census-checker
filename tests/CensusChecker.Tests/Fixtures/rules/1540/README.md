@@ -1,0 +1,2 @@
+- fires.csv: Row 3 UPN has a letter in characters 5-12.
+- passes.csv: Characters 5-12 are all digits.

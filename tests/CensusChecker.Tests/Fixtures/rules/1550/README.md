@@ -1,0 +1,2 @@
+- fires.csv: Row 3 UPN ends in I, which is not allowed.
+- passes.csv: Row 3 UPN ends in B, which is allowed.

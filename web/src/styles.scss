@@ -1,0 +1,68 @@
+// GOV.UK Frontend with Arial: the GDS Transport typeface is only licensed for GOV.UK, so it is not used.
+@use "govuk-frontend/dist/govuk" with (
+  $govuk-font-family: (arial, sans-serif),
+  $govuk-include-default-font-face: false,
+  $govuk-assets-path: "/assets/"
+);
+
+body {
+  margin: 0;
+}
+
+// Plain header: no crown and no GOV.UK name, because this is not a GOV.UK service.
+.app-header {
+  background: #0b0c0c;
+  border-bottom: 10px solid #505a5f;
+  color: #ffffff;
+  font-family: arial, sans-serif;
+}
+
+.app-header__container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+}
+
+.app-header__service {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus {
+    outline: 3px solid transparent;
+    background: #ffdd00;
+    color: #0b0c0c;
+    box-shadow: 0 -2px #ffdd00, 0 4px #0b0c0c;
+  }
+}
+
+.app-header__tag {
+  border: 2px solid #ffffff;
+  padding: 2px 8px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.app-issue:focus {
+  outline: 3px solid #ffdd00;
+  box-shadow: inset 0 0 0 4px #0b0c0c;
+}
+
+.app-quote {
+  margin: 0 0 10px;
+  font-style: italic;
+}
+
+.app-explain {
+  margin-bottom: 15px;
+}
+
+.govuk-main-wrapper:focus {
+  outline: none;
+}

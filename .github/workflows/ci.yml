@@ -1,0 +1,72 @@
+name: CI
+
+# Build and test only. There is no deploy step: deployment is done by hand (see DEPLOY.md).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dotnet:
+    name: API, rules, RAG and MCP (.NET 8)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - run: dotnet restore
+      - run: dotnet build --no-restore -c Release
+      - name: Every rule has a test and an official source URL
+        run: dotnet test tests/CensusChecker.Tests --no-build -c Release --filter "Category=RuleCoverage"
+      - name: Unit and API tests
+        run: dotnet test tests/CensusChecker.Tests --no-build -c Release --logger "trx;LogFileName=results.trx"
+      - name: Evaluation gate (golden, refusal, red-team, explain, validation, MCP)
+        run: dotnet run --project eval/CensusChecker.Eval --no-build -c Release -- --gate --mcp src/CensusChecker.Mcp/bin/Release/net8.0/CensusChecker.Mcp.dll --out eval/results/ci.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dotnet-results
+          path: |
+            tests/CensusChecker.Tests/TestResults/
+            eval/results/ci.json
+
+  web:
+    name: Angular app (unit tests, build, Playwright + axe)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npx ng test --watch=false
+      - run: npx ng build
+      - run: npx playwright install --with-deps chromium
+      - name: Playwright with axe (starts the API and the dev server)
+        run: npx playwright test
+        env:
+          CI: "true"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: web/playwright-report/
